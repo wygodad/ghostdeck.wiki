@@ -4,6 +4,13 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.16.2 — First fan curve verified via the wizard
+*2026-07-05*
+
+The **MSI Sword 16 HX B13V / B14V** fan curve is now **verified**. Its owner ran the new fan-curve wizard — set a known test curve in MSI Center, and GhostDeck found those exact values at the addresses it ships (`0x72` CPU / `0x8A` GPU), confirming the curve tables on real hardware. The Models tab now shows the curve as *editable/verified* instead of *unverified*. This is the first model verified end-to-end through the wizard — exactly how it's designed to work.
+
+---
+
 ## v1.16.1 — Sword 16 HX fan RPM
 *2026-07-05*
 
