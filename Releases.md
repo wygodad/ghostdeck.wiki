@@ -4,6 +4,13 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.16.1 — Sword 16 HX fan RPM
+*2026-07-05*
+
+The **MSI Sword 16 HX B13V / B14V** now shows **CPU fan RPM** instead of "—". The fan-tachometer register wasn't mapped for this model; the owner's earlier EC dump showed plausible, load-varying values at the same address the tested GE78HX board uses (`0xC9`/`0xCB`), so RPM is now read from there. (GPU RPM reads 0 while the discrete GPU's fan is idle.)
+
+---
+
 ## v1.16.0 — Sub-tabs, fan-curve verification, and a tidier top bar
 *2026-07-05*
 
