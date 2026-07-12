@@ -4,6 +4,18 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.16.3 — More models verified by their owners
+*2026-07-12*
+
+Two more community confirmations landed:
+
+- **MSI Crosshair A16 HX (D7W/D8W)** — its **fan curve is now verified**: the owner ran the wizard and it found the test curve at exactly the addresses GhostDeck ships (`0x72` CPU / `0x8A` GPU).
+- **MSI Raider GE67 HX 12U** — **promoted to Tested**: the owner's per-scenario snapshot matched the shipped recipe 1:1 and they hardware-confirmed all three checks (Silent lowers power/noise, Extreme unlocks, switching stable).
+
+That's **4 models tested on real hardware** now, plus growing curve coverage — all driven by owners using the in-app Report / verify flow. Thank you! 🙌
+
+---
+
 ## v1.16.2 — First fan curve verified via the wizard
 *2026-07-05*
 
