@@ -4,6 +4,19 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.16.6 — Clearer fan-curve wizard
+*2026-07-12*
+
+Two fixes to the fan-curve report flow:
+
+- If a capture comes back empty, the wizard now tells you **why**. When your laptop isn't in the Advanced-curve state (e.g. it's in Silent, so the EC still holds the default curve), it says so and tells you to switch to Extreme, set the Advanced curve, Save, stay in Extreme, and capture again — instead of a vague "couldn't locate the test curve".
+- Fixed the button/step label showing "Capture _scan" instead of "Capture & scan".
+
+## v1.16.5 — Easier dump pasting
+*2026-07-12*
+
+The report wizards no longer pre-fill the "paste your dump here" field. It used to be seeded with a placeholder, and reopening the report link restored it and wiped whatever you'd pasted — so dumps sometimes arrived empty. Now that field starts empty (the report is on your clipboard and saved to a .txt), so Ctrl+V just works. Every other field is still filled in for you.
+
 ## v1.16.4 — GE67 HX 12U fan curve verified
 *2026-07-12*
 
