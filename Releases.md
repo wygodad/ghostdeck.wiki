@@ -4,6 +4,13 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.16.4 — GE67 HX 12U fan curve verified
+*2026-07-12*
+
+The **MSI Raider GE67 HX 12U** fan curve is now **verified** too — its owner ran the wizard and it found the test curve at the shipped `0x72` (CPU) / `0x8A` (GPU) addresses. So this model is now fully confirmed: profiles, and fan curve.
+
+---
+
 ## v1.16.3 — More models verified by their owners
 *2026-07-12*
 
