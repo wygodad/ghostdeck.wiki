@@ -4,6 +4,81 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.19.0 — Interface options, faster window, tidier tables
+*2026-07-13*
+
+A polish pass on top of the visual refresh, plus a proper fix for the tab-loading stutter some people saw.
+
+### Snappier window (fixed at the source)
+Opening a tab for the first time used to flash white for a moment and feel sluggish, and it came back every time you reopened the window. That was WinForms creating dozens of native controls on the spot. Now the window is **pre-built hidden a couple of seconds after startup** (every page and control created off-screen), and **closing the window hides it instead of destroying it** — so the first open, every tab switch, and every reopen are instant. Nothing is lost; the app still lives in the tray.
+
+### New "Interface" settings section
+- **Background grid** — the faint grid behind every tab can be turned off.
+- **Tabs as icons** — any main tab can be moved out of the tab row into an icon-only button on the right of the header (past the version number). Handy if you want, say, **Models** always one click away without it taking a slot in the tab strip.
+
+### Scenarios, restyled
+Profile tiles now match the ghostdeck.dev cards: the active profile gets a soft inner glow and an outlined **ACTIVE** chip, the rest a quiet **SELECT** hint. Charge limit and AC/battery auto-switch moved into the same kind of boxes as Fan Boost and Gaming overlay, so every feature reads as one consistent block. The GhostDeck wordmark moved to the left of the tabs, and the tested/experimental badge now sits in the header next to the version.
+
+### Status & tables
+The five gauges (and the metric boxes under them) now spread across the full width instead of hugging the left. The EC-byte legend, the live fan-curve table, the change log and the full-log window use the same **colour language** — muted labels, accent keys, per-fan colours — so they're easier to scan. Fan-curve charts gained a translucent gradient fill and node guide lines.
+
+### Also
+- A **fifth application-icon** style (cyan ghost on a light tile).
+- **Start over** buttons in both report wizards — a capture run in the wrong MSI Center state can be repeated without restarting the app.
+- Tabs are clickable across their whole height, not just the text line.
+
+**Full changelog:** [1.19.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
+## v1.18.1 — Icon choice, report restart, small fixes
+*2026-07-13*
+
+Follow-ups from community feedback in [discussion #9](https://github.com/wygodad/ghostdeck/discussions/9):
+
+- **Pick your app icon** (Settings → Application icon): the GhostDeck logo, the ghost on a dark rounded tile (the new default), the ghost on a light tile, or the classic pre-1.18 gauge. The tray icon still changes colour with the active profile in every style.
+- **Autostart survives moving the exe.** The scheduled task remembered the exe path from when you enabled autostart, so moving `GhostDeck.exe` into Program Files silently broke it. It now re-points itself on every start.
+- **Overlay "Limit"** shows **OFF** when the charge limit isn't managed by the app, instead of a stale percentage.
+- **Shortcut boxes** follow the theme now (no more glaring white border in dark mode), clicking an overlay checkbox no longer lights up the Position dropdown, and **"Send feedback"** can be hidden from the tray menu.
+- **Status tables** restyled with alternating row shading, and the in-app update download now shows a "Downloading… X%" label above a progress bar.
+
+## v1.18.0 — In-app updates & a full visual refresh
+*2026-07-13*
+
+The big one. GhostDeck now looks like its website and can update itself.
+
+### Update from inside the app
+When a newer version is found, the **Updates** tab shows an **Install** button: it downloads the new build with a progress bar and restarts on the new version (keeping the old exe as a `.bak`, cleaned up next start). No more downloading from GitHub and swapping files by hand. Falls back to the releases page if anything fails.
+
+### ghostdeck.dev look
+The dark theme now matches the site — near-black background, neon-cyan accents for gauges and indicators, blue fills for buttons and toggles (so white text stays readable), and dark mode is the default for new installs. New **ghost logo** everywhere (app / taskbar / window / tray, plus a wordmark in the header), new **scenario icons** (feather / scales / bolt / battery), new default profile colours, and **segmented tick-ring gauges** on Status. Badges became outlined chips; the change-history window got themed rows instead of the white-on-black grid.
+
+### Faster, too
+Status and Fan curve did dozens of EC reads on the UI thread when you opened them — now they read in the background and paint instantly from the last snapshot. Settings is pre-built after startup and a language change repaints in one go.
+
+**Full changelog:** [1.18.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
+## v1.17.1 — Dark-theme dropdowns
+*2026-07-12*
+
+The Language, On AC / On battery and overlay-position dropdowns kept a white field, button and list in dark mode (and flashed light on hover). They now use a fully theme-aware combo that paints itself, so they match the theme with no flicker.
+
+## v1.17.0 — Shortcut toggles, tray trimming, overlay tweaks
+*2026-07-12*
+
+Mostly driven by [discussion #9](https://github.com/wygodad/ghostdeck/discussions/9):
+
+- **Turn individual shortcuts on/off** (Settings → Keyboard shortcuts), plus a master "All shortcuts" switch — so accidental triggers can be disabled.
+- **Trim the tray menu** (Settings → Tray menu): hide *Status*, *Fan curve*, *Models*, *Report/verify* or *Change log*. The tray order now mirrors the tabs, and Fan Boost / Gaming overlay / Lock overlay show a dim marker when off so their state is always visible.
+- **Gaming overlay "Bold text"** option for the small metric labels, so they stay readable when the overlay is scaled down.
+- **Status → VRAM** shows as a bar under RAM when the total is known, and the Settings layout was tidied (Updates card aligned to the bottom, profile colours on one row). Fixed a big empty gap that could open on the Settings tab after scrolling and resizing.
+
+**Full changelog:** [1.17.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.16.6 — Clearer fan-curve wizard
 *2026-07-12*
 
