@@ -4,6 +4,27 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.21.0 — Fan-curve presets, history charts, CLI
+*2026-07-15*
+
+The biggest feature release so far — and half of it grew straight out of community reports. There's an illustrated tour in **[What's new in GhostDeck 1.21](Whats-new-in-GhostDeck-1.21)** and a dedicated deep-dive into the new command line in **[Automating GhostDeck with the CLI](Automating-GhostDeck-with-the-CLI)**.
+
+### Fan curves, finally with memory
+Save your curves as **named presets**, switch them from the editor or straight from the tray menu, and **assign a preset per profile** — Balanced, Extreme and Super Battery each apply their own curve automatically on every switch (Silent deliberately stays stock: its power cap lives in the same EC byte a curve needs). Presets export/import as plain JSON, and a **Share…** button builds a ready-to-post GitHub Discussion (new **[Fan curves](https://github.com/wygodad/ghostdeck/discussions/categories/fan-curves)** category) with your model and curve attached.
+
+### See the last hour, not just the last second
+Status has a new **History** sub-tab: CPU/GPU temperature, fan duty and fan RPM over the last 5–60 minutes, with a crosshair readout (selected · now). Everything stays in memory — nothing is written or sent anywhere — unless **you** export the window to **CSV/JSON** for your own analysis.
+
+### Scripts, meet GhostDeck
+A native **command line**: `GhostDeck.exe --profile Silent`, `--fanboost on`, `--curve "<preset>"`, `--panic`, `--status` (JSON). Commands go to the running app (same safety gates as the UI) or run one-shot when it's closed. Task Scheduler, Stream Deck, AutoHotkey — full reference in [docs/CLI.md](https://github.com/wygodad/ghostdeck/blob/main/docs/CLI.md).
+
+### Community
+**MSI Cyborg 15 A12VF is now Tested** (with real fan RPM) thanks to a picture-perfect report — and the Models tab gained a **Thanks column** crediting everyone whose verification carries a model: reports like these are what this project runs on.
+
+**Full changelog:** [1.21.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.20.0 — Settings backup, temperature alert, panic reset
 *2026-07-14*
 
