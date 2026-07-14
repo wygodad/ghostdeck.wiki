@@ -13,7 +13,7 @@ Three quality-of-life features that have been on the wishlist for a while — pl
 **Settings → Backup** exports every preference — profile colours, hotkeys, AC/battery rules, overlay layout, alert settings — to a single JSON file, and imports it back after a reinstall or on a second machine. Machine-specific state (the firmware-change guard, window position) deliberately stays local, so an imported file never confuses the safety checks on a different laptop.
 
 ### Know when it's running hot
-A new opt-in **temperature alert** (Settings → Notifications): when the CPU or GPU stays above your chosen threshold (70–100 °C) for a chosen time (5–60 s), you get an OSD toast and a tray notification, and the event lands in the change history. A built-in cool-down keeps a long gaming session from spamming you. The 70/75 °C steps are there so you can see it fire without heating the laptop up first.
+A new opt-in **temperature alert** (Settings → Notifications): when the CPU or GPU stays above your chosen threshold (70–100 °C) for a chosen time (5–60 s), you get an OSD toast and a tray notification, and the event lands in the change history. A built-in cool-down keeps a long gaming session from spamming you. The 70/75 °C steps are there so you can see it fire without heating the laptop up first. And since a one-second toast is easy to miss, the **OSD display time is now adjustable** (1–15 s) — alerts always stay up at least 5 s.
 
 ### One key back to safety
 The new **panic reset hotkey** (default `Ctrl+Alt+F10`) returns the machine to a safe stock state in one press: Fan Boost off, **Balanced** profile, fans back on the automatic curve — even releasing a custom fan curve. Experimenting with curves and something feels wrong? One key, stock behaviour.

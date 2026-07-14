@@ -39,6 +39,8 @@ Paste here, e.g.:
 
 A short spike while a game loads won't trigger it — the temperature has to *stay* above the line. And once it fires, a built-in cool-down means a long hot session nudges you once, not every three seconds.
 
+A toast you can't read is a toast wasted, so the **OSD display time is adjustable** too (1–15 s, same card) — it applies to every GhostDeck toast, and alerts always stay on screen for at least 5 seconds regardless.
+
 Want to see it in action right away? That's what the 70 and 75 °C steps are for: set 70 °C / 5 s, open a browser with too many tabs, and watch it fire — no stress test required.
 
 <!-- IMAGE 3: screenshot of the OSD toast / tray balloon showing "High temperature - CPU xx°C / GPU xx°C".
