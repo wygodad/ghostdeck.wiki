@@ -14,9 +14,7 @@ The curve editor was always fun; keeping only *one* curve was not. Now:
 - **Switch anywhere.** Pick presets in the editor — or from the **tray menu**, without opening the window at all.
 - **A preset per profile.** Assign a different curve to Balanced, Extreme and Super Battery, and GhostDeck applies the right one automatically on every profile switch — hotkey, tray, panel or AC/battery auto-switch. (*Silent stays stock by design: its power cap and the curve mode share one EC byte, a hardware fact no software can wish away.*)
 
-<!-- IMAGE 1: Fan curve tab with the preset bar (picker + colored buttons) and per-profile assignment row.
 ![Fan curve presets](images/v121-presets.png)
--->
 
 Presets live in your settings, so the **backup from 1.20 carries them automatically**. And two safety notes, because that's how we do things here: the **panic hotkey ignores presets** (panic means stock behaviour), and a profile changed by MSI software is **left alone** — GhostDeck never fights over your fans.
 
@@ -34,9 +32,7 @@ Live gauges tell you what's happening *now*. The new **Status → History** sub-
 - **Memory-only by design.** The buffer lives in RAM, starts empty at launch, and nothing is written to disk or sent anywhere.
 - …unless *you* want it: **Export…** saves the visible window as **CSV or JSON** (time, profile, temps, fans, RPM, CPU load) — ready for Excel, pandas or whatever you analyze with. Perfect for before/after proof of what a profile or curve actually changed.
 
-<!-- IMAGE 2: Status -> History with the crosshair visible and the range picker + Export button.
 ![History charts](images/v121-history.png)
--->
 
 ---
 
@@ -67,9 +63,7 @@ And because models don't verify themselves, the **Models tab now has a "Thanks" 
 - **@alibi90** — Raider GE67 HX 12U, plus a stream of sharp UI feedback
 - **@hengeleng10-tech** — Cyborg 15 A12VF, the newest addition
 
-<!-- IMAGE 3: Models tab showing the Thanks column with the clickable @nicks.
 ![Thanks column](images/v121-thanks.png)
--->
 
 Your name could be here too — if your model says *experimental*, the in-app **Report / verify (⚑)** wizard takes two minutes and is read-only. That's the entire onboarding.
 
