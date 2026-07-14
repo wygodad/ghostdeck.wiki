@@ -15,10 +15,7 @@ Not anymore. **Settings → Backup** gives you two buttons:
 - **Export settings…** writes every preference to a single JSON file.
 - **Import settings…** brings it all back — colours, hotkeys, rules, overlay, alerts, language, theme — and applies it live, no restart needed.
 
-<!-- IMAGE 1: screenshot of Settings -> the "Backup" card with the Export/Import buttons.
-Paste here, e.g.:
 ![Settings backup card](images/v120-backup.png)
--->
 
 The file is plain JSON, so it also makes a great "known good" snapshot before you experiment. And it's deliberately smart about what it does **not** import: machine-specific state like the firmware-change guard and the window position stays local, so a file from one laptop never confuses the safety checks on another.
 
@@ -32,10 +29,7 @@ Your fans know when things get toasty — now GhostDeck can tell *you*. The new 
 - pick **how long** the temperature must stay there (5–60 s, default 10),
 - get an **OSD toast + tray notification**, and an entry in the change history.
 
-<!-- IMAGE 2: screenshot of Settings -> the "Notifications" card (toggle + threshold + time selects).
-Paste here, e.g.:
 ![Temperature alert settings](images/v120-alert-settings.png)
--->
 
 A short spike while a game loads won't trigger it — the temperature has to *stay* above the line. And once it fires, a built-in cool-down means a long hot session nudges you once, not every three seconds.
 
@@ -43,10 +37,7 @@ A toast you can't read is a toast wasted, so the **OSD display time is adjustabl
 
 Want to see it in action right away? That's what the 70 and 75 °C steps are for: set 70 °C / 5 s, open a browser with too many tabs, and watch it fire — no stress test required.
 
-<!-- IMAGE 3: screenshot of the OSD toast / tray balloon showing "High temperature - CPU xx°C / GPU xx°C".
-Paste here, e.g.:
 ![Temperature alert OSD](images/v120-alert-osd.png)
--->
 
 ---
 
@@ -62,10 +53,7 @@ Press **`Ctrl+Alt+F10`** (rebindable, like every GhostDeck hotkey). One press an
 
 An OSD confirms what happened, and the change history logs it like any other switch. It works even while the firmware-change guard is holding automatic writes after a BIOS update — a deliberate action from you always wins.
 
-<!-- IMAGE 4: screenshot of the hotkey list in Settings with "Panic reset" row visible,
-or the OSD after pressing it. Paste here, e.g.:
 ![Panic reset hotkey](images/v120-panic.png)
--->
 
 ---
 
