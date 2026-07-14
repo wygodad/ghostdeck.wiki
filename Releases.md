@@ -4,6 +4,21 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.22.0 — Automatic refresh-rate switching on AC / battery
+*2026-07-15*
+
+A community-requested one ([discussion #18](https://github.com/wygodad/ghostdeck/discussions/18), thanks @alibi90) — and the first GhostDeck feature that works on **every** laptop, because it doesn't touch the EC at all. Full tour: **[What's new in GhostDeck 1.22](Whats-new-in-GhostDeck-1.22)**.
+
+### 240 Hz plugged in, 60 Hz on the go
+Settings → Power got an opt-in toggle plus two pickers: your preferred refresh rate **on AC** and **on battery**. Unplug and the panel drops to 60 Hz for battery life; plug back in and your 144/240 Hz comes right back — automatically, with an OSD toast and a change-history entry. The pickers list only the modes your panel actually reports, the switch changes frequency only (resolution stays), and external monitors are left alone. `--status` now reports `refreshHz` too.
+
+### Also fixed
+The History **Export** button no longer clips at 125–140% display scale, and the Models tab now shows a **live tested-model count** (it proudly said "1 tested" long after there were five) — plus the whole tab is finally translated into all 8 languages.
+
+**Full changelog:** [1.22.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.21.0 — Fan-curve presets, history charts, CLI
 *2026-07-15*
 
