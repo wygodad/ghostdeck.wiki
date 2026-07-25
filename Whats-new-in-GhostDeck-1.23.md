@@ -14,7 +14,7 @@ Every FPS overlay has the same dirty secret: most of them hook the game's render
 - The counter follows the game even when you alt-tab to the desktop or to GhostDeck itself - and a screenshot tool grabbing focus for a second won't blank it.
 - The monitor runs **only while the overlay or the Gaming tab is open**. Close both and the cost is exactly zero.
 
-*(screenshot soon: overlay with FPS during a game - images/v123-overlay-fps.png)*
+![Gaming overlay with FPS and frametime during a game](images/v123-overlay-fps.png)
 
 ## 📊 Status → Gaming
 
@@ -25,7 +25,15 @@ A new sub-tab made for one question: *how does it actually run?*
 - A picker with your **last game sessions** (5-50, configurable) - browse any of them and export it as JSON or CSV.
 - The FPS also lands in Status → History next to temperatures, fan duty and RPM, so you can line up "the game dipped" with "the fans maxed out" an hour later.
 
-*(screenshot soon: Gaming tab with live chart - images/v123-gaming-tab.png)*
+![Status → Gaming: live FPS, frametime, 1% low and the 60-second chart](images/v123-gaming-tab.png)
+
+Pick any remembered session and pull its full data back out with **Export…**:
+
+![Saved game sessions with per-session export](images/v123-gaming-sessions.png)
+
+And here is the same story an hour later, on Status → History - FPS lined up with temperatures and fans:
+
+![FPS chart alongside temperatures and fans in Status → History](images/v123-history-fps.png)
 
 ## 🏁 The session report
 
@@ -41,7 +49,11 @@ It arrives as a sleek borderless popup (no window chrome, GhostDeck-styled, with
 
 Any interaction pins it until you close it; otherwise it slips away after a configurable 20-60 seconds (or stays until closed - your call, Settings → Gaming overlay).
 
-*(screenshot soon: session report popup - images/v123-session-popup.png)*
+![Game-session report popup](images/v123-session-popup.png)
+
+Everything is configurable in **Settings → Gaming overlay** - the popup itself, how long it stays, and how many sessions the app remembers:
+
+![Session-report options in Settings → Gaming overlay](images/v123-settings-session.png)
 
 ## 🔋 Profile restore after sleep *(opt-in)*
 
