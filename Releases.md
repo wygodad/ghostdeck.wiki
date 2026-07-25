@@ -4,6 +4,33 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.23.0 - FPS counter, game-session reports, 12 tested models
+*2026-07-26*
+
+The gaming update. GhostDeck now measures the **FPS and frametime of any game** - driver-free, injection-free, anti-cheat-safe - pairs them with the temperatures and fan data only it can see, and hands you a **session report** when you quit. Illustrated tour: **[What's new in GhostDeck 1.23](Whats-new-in-GhostDeck-1.23)**.
+
+### FPS without touching the game
+A private ETW session listens to Windows' own `Present` events (the same source Intel PresentMon uses): no DLL injection, no kernel driver, nothing ever touches the game process. The gaming overlay gains **FPS** and **frametime** metrics, and the monitor runs **only** while the overlay or the new Gaming tab is open - zero idle cost.
+
+### Status → Gaming
+A new sub-tab with live FPS / frametime / 1% low / stutter readouts and a 60-second frametime chart (stutter markers included), plus a browsable history of your **last 5-50 game sessions** with per-session JSON/CSV export.
+
+### The session report
+Quit a game and a sleek borderless popup appears: duration, average FPS, 1% low, max temperatures, average fan RPM, the profile you played on, and a frametime sparkline. Drag it anywhere, **save it as a PNG** for Discord, export the data, or jump straight to the Gaming tab. Any interaction pins it; visibility time is configurable (20-60 s or until closed).
+
+### Profile restore after sleep *(opt-in)*
+Some ECs wake from sleep or hibernation in Super Battery on their own. Settings → Power gains a toggle that re-asserts your chosen profile a few seconds after resume and at startup.
+
+### Community - seven models promoted in one release
+Thanks to picture-perfect owner reports, **Thin GF63 12VE**, **Titan 18 HX Dragon Edition**, **Bravo 15 B7ED**, **Bravo 17 C7VE/D7VFK**, **GF63 Thin 11UC/11SC**, **Katana GF66 11UE/11UG** and **Pulse/Katana 17 B13V/GK** are now ✅ Tested - that's **12 tested models**. Fan-curve addresses were verified on the Cyborg 15 and Bravo 15 C7V too. Thank you @fwbvng, @Mung-Bean-Monkey, @AnyTw, @inokra, @Qaron-makaron, @mewmrow, @eaglent1, @dmas-dll and @hengeleng10-tech!
+
+### Also
+Fan-curve editor now clamps out-of-range EC values (no more broken UI on boards with exotic tables), the History Export button stopped growing a few pixels per refresh, and the FAQ explains how to verify a download against the release SHA-256 when a lone antivirus engine cries wolf.
+
+**Full changelog:** [1.23.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.22.0 — Automatic refresh-rate switching on AC / battery
 *2026-07-15*
 
