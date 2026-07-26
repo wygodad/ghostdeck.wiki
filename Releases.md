@@ -4,6 +4,19 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.23.1 - Single-curve boards done right
+*2026-07-27*
+
+A small follow-up born from a great community report ([#22](https://github.com/wygodad/ghostdeck/issues/22), thanks @fwbvng). Some budget boards - first confirmed: the **Thin GF63 12VE** - have only **one controllable fan curve**: MSI Center shows a single slider, and the GPU-side tables in the EC are a dead field. Details: **[What's new in GhostDeck 1.23.1](Whats-new-in-GhostDeck-1.23.1)**.
+
+- On such models the **Fan curve tab now shows one full-width plot** (with a note) instead of a dead GPU graph, and GhostDeck **never writes the unused GPU tables** to the EC.
+- The **fan-curve wizard reports each fan separately**: finding only the CPU test curve now says exactly that, with the located address, instead of a misleading "not located" - so single-fan boards verify cleanly.
+- The GF63 12VE's curve is **verified** (test curve found at the shipped `0x72`), and the preset bar got a bit of breathing room under the hint line.
+
+**Full changelog:** [1.23.1](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.23.0 - FPS counter, game-session reports, 12 tested models
 *2026-07-26*
 
