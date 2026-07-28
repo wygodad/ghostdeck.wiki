@@ -4,6 +4,21 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.24.0 - Settings redesign, signed builds, in-app release notes
+*2026-07-28*
+
+Settings grew into eleven sections on one long page - 1.24.0 rebuilds the whole tab around **icon sub-tabs with a live Start dashboard**, turns Updates into a real release browser, and puts a **digital signature** on every download. Illustrated tour: **[What's new in GhostDeck 1.24.0](Whats-new-in-GhostDeck-1.24.0)**.
+
+- **Settings sub-tabs + Start dashboard** - six groups behind an icon strip; the Start page shows one tile per group with your **live values** (charge limit, refresh rates, alert threshold, overlay metrics, hotkeys, autostart), **quick master switches** on the Gaming and Notifications tiles, and a status header with a **"new version available" chip**. GhostDeck reopens Settings exactly where you left it, across restarts.
+- **Updates tab** - the last **20 releases with download counts**, full release notes readable **inline** (click to expand), a proper Details button, and automatic recovery after a lost connection.
+- **Signed releases** - from this version `GhostDeck.exe` carries an Authenticode signature ("WYGODA DAWID FENIX INSPIRE"): verified publisher in file Properties and UAC, tamper-proof file, and SmartScreen warnings fading over time.
+- **Crosshair 16 HX AI D2XW promoted to Tested** with a verified fan curve ([#43](https://github.com/wygodad/ghostdeck/issues/43)/[#44](https://github.com/wygodad/ghostdeck/issues/44), thanks @Harsh3456D) - **13 tested models**.
+- **Stability** - a refused WMI read (Windows recycling its management service) no longer crashes the app; a hidden overlay no longer polls the EC; Settings always show the live language/theme state; the top bar highlights the active page even when it was opened from an icon-only button.
+
+**Full changelog:** [1.24.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.23.1 - Single-curve boards done right
 *2026-07-27*
 
