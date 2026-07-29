@@ -7,7 +7,7 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 ## v1.24.1 - Boost timer, deeper monitoring, and a first for unsupported firmware
 *2026-07-29*
 
-A community-driven release: five of its headline items came straight from user reports filed in the last two days.
+A community-driven release: five of its headline items came straight from user reports filed in the last two days. Illustrated tour: **[What's new in GhostDeck 1.24.1](Whats-new-in-GhostDeck-1.24.1)**.
 
 - **Fan Boost auto-off timer** ([#51](https://github.com/wygodad/ghostdeck/discussions/51), thanks @cesarcamps) - Settings → Power: switch Boost off automatically after 30 s up to 15 min (or your own value up to 2 h). However you turned it on - tray, hotkey, tile, CLI - the fans return to the profile or running curve when the time is up.
 - **Fan curves survive a reboot** ([#49](https://github.com/wygodad/ghostdeck/discussions/49), thanks @inokra) - an opt-in switch re-applies your active curve a few seconds after startup and wake, so the EC's factory reset no longer silently discards it.
