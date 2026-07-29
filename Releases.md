@@ -4,6 +4,22 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.24.1 - Boost timer, deeper monitoring, and a first for unsupported firmware
+*2026-07-29*
+
+A community-driven release: five of its headline items came straight from user reports filed in the last two days.
+
+- **Fan Boost auto-off timer** ([#51](https://github.com/wygodad/ghostdeck/discussions/51), thanks @cesarcamps) - Settings → Power: switch Boost off automatically after 30 s up to 15 min (or your own value up to 2 h). However you turned it on - tray, hotkey, tile, CLI - the fans return to the profile or running curve when the time is up.
+- **Fan curves survive a reboot** ([#49](https://github.com/wygodad/ghostdeck/discussions/49), thanks @inokra) - an opt-in switch re-applies your active curve a few seconds after startup and wake, so the EC's factory reset no longer silently discards it.
+- **Temperatures on firmware without MSI's EC interface** ([#48](https://github.com/wygodad/ghostdeck/issues/48), thanks @SavAlexander) - a remarkable investigation (the owner decoded his own BIOS) proved some machines, like the Delta 15 A5EFK, simply lack the interface GhostDeck drives. Instead of a dead app, such machines now get live CPU/GPU temperatures from MSI's WMI sensor blocks, clearly labelled "temperatures only". No driver, read-only.
+- **Deeper monitoring** - Status → Charts now shows **every disk** with its name, usage bar and S.M.A.R.T. temperature (NVMe health-log fallback included, both disks available in the overlay), a **battery health panel** (wear %, cycles, design vs full capacity) and Windows' **battery-time estimate** in the tray, Status and the HUD.
+- **One-click diagnostic package** - Settings → System zips a read-only EC dump, the MSI sensor blocks, settings and logs for bug reports; no personal data.
+- **Model support: 15 tested** - Raider GE76 12UE ([#45](https://github.com/wygodad/ghostdeck/issues/45)/[#47](https://github.com/wygodad/ghostdeck/issues/47), thanks @moragab1993) and Raider A18 HX A7VIG ([#50](https://github.com/wygodad/ghostdeck/issues/50), thanks @afk789) promoted to Tested; GP66 Leopard/GE66 Raider fan curve verified ([#52](https://github.com/wygodad/ghostdeck/issues/52)/[#53](https://github.com/wygodad/ghostdeck/issues/53), thanks @krystian-pytlik); both A18 HX boards stop writing a super-battery register MSI Center leaves alone ([#54](https://github.com/wygodad/ghostdeck/issues/54), thanks @Skullkidsrevenge).
+
+**Full changelog:** [1.24.1](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.24.0 - Settings redesign, signed builds, in-app release notes
 *2026-07-28*
 
