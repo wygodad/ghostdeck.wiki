@@ -4,6 +4,23 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.25.0 - Scenes, a smarter tray icon, keyboard backlight and a camera switch
+*2026-08-01*
+
+The release where the pieces start working together: one click can now set your profile, fan curve, refresh rate, overlay, charge limit, keyboard backlight and webcam at once. Illustrated tour: **[What's new in GhostDeck 1.25.0](Whats-new-in-GhostDeck-1.25.0)**.
+
+- **Scenes** - a scene is a named macro over everything GhostDeck already controls, and every field is optional, so it only touches what you picked. "Gaming" sets Extreme, 240 Hz and the overlay on; "Work" drops to Silent, 60 Hz, overlay off, 80 % charge limit. Run one from a card on the Scenarios tab, the tray menu, its own global hotkey, the tray scroll wheel or `--scene "Name"` on the command line. One click adds a starter set - Gaming, Work, Travel, plus a **"Current setup"** scene frozen from your machine as it is right now, so you can always get back.
+- **The tray icon does more than one thing** - **scroll the wheel** over it to switch profiles (or scenes, or backlight levels), **middle-click** for Fan Boost. Left, middle and wheel are all configurable in Settings → System, from toggling the overlay to opening any tab. Spinning fast is safe: the target is previewed on screen and applied once, when the wheel stops.
+- **Keyboard-backlight level** - off / low / mid / high on models where the register is documented (82 firmware families), as a tile, an assignable hotkey, a wheel mode, `--kbd` and a scene field. It follows your Fn key, so both stay in sync. Laptops with per-key RGB keyboards keep using their own Fn key - **[here is why, with the measurements](https://github.com/wygodad/ghostdeck/blob/main/docs/LIGHTING.md)**.
+- **Webcam switch** - the same EC-level cut-off the Fn camera key uses: the camera leaves the USB bus entirely, below Windows privacy settings. Available as a tile, a hotkey, `--webcam` and a scene field, plus an advanced **hard camera block** for when nothing should be able to switch it back on. A panic reset always restores the camera.
+- **A more useful Scenarios tab** - a refresh-rate switch that works on any laptop, a red panic-reset button, three columns on wide windows, and the ability to hide any tile (or the whole Scenes section) in Settings → General.
+- **EC live view** (`Ctrl+Shift+E`) - a read-only window showing all 256 EC bytes refreshed live, with changed registers highlighted and named. Press an Fn key and see instantly which register reacts; built to make model support reports far quicker.
+- **Model support: 16 tested** - Vector A18 HX A9WHG promoted to Tested ([#54](https://github.com/wygodad/ghostdeck/issues/54), thanks @Skullkidsrevenge), Raider A18 HX A7VIG fan curve hardware-verified ([#55](https://github.com/wygodad/ghostdeck/issues/55), thanks @afk789), and the GE76 entry renamed to **12UE / 12UGS** ([#47](https://github.com/wygodad/ghostdeck/issues/47), thanks @moragab1993).
+
+**Full changelog:** [1.25.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.24.1 - Boost timer, deeper monitoring, and a first for unsupported firmware
 *2026-07-29*
 
