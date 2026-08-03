@@ -4,6 +4,25 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.26.0 - Scenes on a schedule, battery rules, HDR, and the input switches
+*2026-08-04*
+
+Scenes learned WHEN to run - and got four new things to control. Illustrated tour: **[What's new in GhostDeck 1.26.0](Whats-new-in-GhostDeck-1.26.0)**.
+
+- **Scene schedule** - different settings for work hours, nights and weekends: weekday + time-window rules apply a scene when the window starts (overnight ranges fine, also applied right after boot). Edge-triggered by design, so your manual changes inside a window are respected; overlaps resolve top-down.
+- **Battery-level rules** - below 30 % go Super Battery, above 80 % back to Balanced (or any profile/scene you pick). Direction-aware and fired once per crossing, re-armed 3 pp past the threshold - no back-and-forth switching.
+- **Scenes: brightness + HDR** - the internal panel's brightness (5-100 %) and HDR are scene fields now, so "Gaming" can mean 240 Hz, 80 % and HDR on while "Work" turns it all down.
+- **Windows-key lock** - block both Win keys while gaming (brick, scene field, `Ctrl+Alt+F8`, `--winlock`); Win+L is blocked too while active, Ctrl+Alt+Del never is, a panic reset always unlocks.
+- **Touchpad switch** - device-level on/off (what Device Manager does) from a scene, a brick, `Ctrl+Alt+F9` or `--touchpad`; the hotkey and a panic reset always bring it back.
+- **Fn / Windows key swap** - hardware-level, EC-persisted, on 162 documented firmware families: pick the Fn side in Settings → System or with `--fnswap`.
+- **Scene cards show chips** - every setting as its own pill, the profile pill in that profile's color; segmented buttons stopped squeezing their labels, and the gear on Scenarios jumps to (and highlights) the card that decides what the tab shows.
+- **CLI catch-up** - `--refresh`, `--charge`, `--brightness`, `--hdr`, `--touchpad`, `--winlock`, `--fnswap`, `--fanboost on <seconds>`, headless `--diag`, and a much richer `--status`.
+- **Models** - Cyborg 15 A13VF hardware-verified ([#57](https://github.com/wygodad/ghostdeck/issues/57), thanks @M-Essa11) and 10 new experimental models from the msi-ec sync ([#59](https://github.com/wygodad/ghostdeck/issues/59)) - **~145 firmware ids recognised**.
+
+**Full changelog:** [1.26.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.25.0 - Scenes, a smarter tray icon, keyboard backlight and a camera switch
 *2026-08-01*
 
