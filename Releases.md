@@ -4,6 +4,18 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.27.0 - Model support without waiting for releases
+*2026-08-04*
+
+One structural change: the model database now updates itself. Details: **[What's new in GhostDeck 1.27.0](Whats-new-in-GhostDeck-1.27.0)**.
+
+- **Signed model-database updates** - newly verified laptops and fan curves reach every user within a day: the daily check fetches a digitally signed `models.json` from the repo and uses it from the next start when newer. The signing key exists only on the maintainer's machine; the signature is re-checked on every launch, older files are never accepted, and anything invalid falls back to the built-in tables - a bad download can never break the app.
+- **Modern 14 C12M promoted to Tested** ([#61](https://github.com/wygodad/ghostdeck/issues/61), thanks @ping-myildirim) with a hardware-verified single-fan curve and live CPU fan RPM ([#60](https://github.com/wygodad/ghostdeck/issues/60)) - **17 models tested**.
+
+**Full changelog:** [1.27.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.26.0 - Scenes on a schedule, battery rules, HDR, and the input switches
 *2026-08-04*
 
