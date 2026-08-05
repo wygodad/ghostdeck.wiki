@@ -4,6 +4,21 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.28.0 - Temperature in the tray, two layout bugs fixed, lighter in the background
+*2026-08-05*
+
+Almost all of it comes from [discussion #9](https://github.com/wygodad/ghostdeck/discussions/9), thanks @its475. Illustrated tour: **[What's new in GhostDeck 1.28.0](Whats-new-in-GhostDeck-1.28.0)**.
+
+- **Temperature in the notification area** - CPU and GPU as their own icons next to the clock, with your own warning/hot thresholds and colours. Two icons because a tray icon fits two digits, not two values. Off by default, Settings -> System, card "Temperature in the tray".
+- **The horizontal scrollbar in Settings is gone** - the sub-tab strip does not fit at the minimum window size in 7 of the 8 languages, so it now shrinks to icons instead of overflowing; the tab you are on keeps its label and the hovered one expands in place.
+- **Scenarios and Report no longer draw in the wrong place after scrolling** - both pages were positioning child controls in content coordinates on a page Windows had already shifted.
+- **Lighter in the background** - one shared WMI session instead of one per Embedded Controller call, the Status page's ~6 MB offscreen buffer released when hidden, and tray mouse-wheel actions (a system-wide mouse hook) now opt-in on new installs.
+- **Small ones** - clicking the tab you are already on resets that page, Settings can always open on Start, and per-scene shortcuts moved into their own card so Hotkeys uses both columns.
+
+**Full changelog:** [1.28.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.27.0 - Model support without waiting for releases
 *2026-08-04*
 
