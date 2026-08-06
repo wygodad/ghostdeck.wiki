@@ -4,6 +4,20 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.29.0 - Model updates that do not wait for a restart
+*2026-08-07*
+
+Illustrated tour: **[What's new in GhostDeck 1.29.0](Whats-new-in-GhostDeck-1.29.0)**.
+
+- **The signed model database applies while the app runs** and is checked far more often: at every start, when you open the Models tab, and from a new **Check now** button in Settings -> System -> Updates and in the Models footer. A newer database goes live immediately, so the Models tab, the tier gate, fan RPM and the fan-curve layout follow without closing anything. It waits for in-flight Embedded Controller writes to finish, and always waits for an open fan-curve editor rather than changing the register layout mid-edit. The release check stays on its daily window because it talks to the rate-limited GitHub API.
+- **Katana 15 HX B14WEK is Tested** ([#63](https://github.com/wygodad/ghostdeck/issues/63), [#64](https://github.com/wygodad/ghostdeck/issues/64), thanks @zajebistylukasz-beep), the **18th model confirmed on real hardware**, with a fan curve verified on both fans and live fan RPM.
+- **Fixed:** the unassigned-hotkey placeholder showed Polish text in every language; scene cards squeezed the chips against the scene name once a card carried two rows.
+- **Changed:** tray temperature colours ship as brand cyan / amber / red; colours you picked yourself are untouched.
+
+**Full changelog:** [1.29.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.28.0 - Temperature in the tray, two layout bugs fixed, lighter in the background
 *2026-08-05*
 
