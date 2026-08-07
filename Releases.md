@@ -4,6 +4,22 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.30.2 and v1.30.3 - Making the power test tell the truth about itself
+*2026-08-07*
+
+Six runs on the reference board in one evening, and almost everything below came from watching them fail in ways the report did not admit to.
+
+- **Reports could silently miss the clipboard.** Windows refuses the clipboard outright whenever another program is holding it open, and every report wizard swallowed that: the file was written correctly, the clipboard kept the **previous** report, and the page still told you to paste. That is how a stale run reaches an issue with nobody noticing. The copy now retries, checks what landed, and says so if it failed. It also refuses an empty string, which the old call did for free, so "Copy all" on an empty change log no longer wipes your clipboard.
+- **The test refuses to start on a busy machine.** Three seconds of measuring how much of the processor is already spoken for, and above 15 % it stops before writing anything. Catching that up front costs three seconds; catching it afterwards costs five minutes of hot fans and a report to throw away. The warning card now also says plainly to leave the machine alone while it runs, which turns out to be the instruction that decides whether any of the numbers mean anything.
+- **The test was starving the service it reads through.** Every controller reading is a WMI call, and that service needs a processor to answer on. With all of them loaded, the phase holding 95 % of the machine waited up to **44 seconds** for one reading and ran for eleven minutes, while the phase that happened to hold 89 % never waited at all. Two logical processors are now left out of the load, the same in every phase, and the longest wait fell to under five seconds. Phases are bounded by the clock, so a slow reading costs samples rather than minutes.
+- **It says when the numbers cannot be trusted, and when they can.** A run where the phases got uneven shares of the machine is named along with which way that bends the comparison. A slow controller reading gets its own note saying it is the test's own doing, instead of sending you hunting for other software that is not there.
+
+Smaller ones from a review of all of it: figures are weighted by the interval they were measured over, rejected fan-tachometer readings no longer count as a stopped fan, and the steady window is twenty-five seconds of load rather than twenty-five samples of whatever length.
+
+**Full changelog:** [1.30.3](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.30.1 - What the first power test on real hardware found
 *2026-08-07*
 
