@@ -4,6 +4,22 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.30.1 - What the first power test on real hardware found
+*2026-08-07*
+
+Everything here comes from running 1.30.0's new Power test on the reference board within an hour of shipping it ([#72](https://github.com/wygodad/ghostdeck/issues/72)). The headline answer held up: **Silent really does cap power**, to 69 % of Balanced's delivered work and 1.4 GHz less clock, and the two independent measures behind that figure agreed to within three points. The run also broke four things.
+
+- **Fan RPM could read as 239,000.** The tachometer register holds a divisor, so catching it between updates turns into a number no laptop fan can reach. This was never a power-test problem: the same code feeds Status and the gaming overlay, so it could appear there at any moment. Anything past a plausible fan speed is now reported as no reading.
+- **The power test's GPU columns counted seconds when there was no GPU to read.** A discrete GPU powers down under a CPU-only load and the controller reports its whole block as zeros, which averaged out to a 34 °C graphics chip. Those seconds are excluded now, and a **gpu** column says how many were counted.
+- **The sampler assumed exactly one second between samples.** It waits a second and *then* reads the controller, so a slow read was reported as a burst of computation. Each sample carries its measured gap and the work figure is a rate.
+- **The test now says when the machine was not idle.** A second run put Silent at 37 instead of 69 while its clock barely moved, because a virus scan of the freshly downloaded executable was taking the processor: the load threads run below normal priority so anything else wins, the work column collapses and the clock does not. That is a confident wrong answer, which is the one thing this feature exists to prevent. Every second now records how much of the machine the test actually had, and a run that got too little is called out in amber on the results line and above the table.
+
+The steady table also prints the **lowest and highest clock** in the window, because this board cycles between two power states under sustained load and the average otherwise depends on where the window happened to fall.
+
+**Full changelog:** [1.30.1](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.30.0 - Measure your profiles instead of guessing
 *2026-08-07*
 
