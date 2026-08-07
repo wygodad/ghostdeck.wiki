@@ -4,6 +4,20 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.30.0 - Measure your profiles instead of guessing
+*2026-08-07*
+
+Illustrated tour: **[What's new in GhostDeck 1.30.0](Whats-new-in-GhostDeck-1.30.0)**.
+
+- **Power test**, a third wizard under Report / verify, runs the same all-core load in SILENT, BALANCED and EXTREME and samples temperatures, both fan duty values, both tachometers, the CPU clock and the work the processor actually completes once a second. The last 25 seconds of each phase become one comparison table, so "does Silent really cap power on this board" stops being something you judge by ear. It needs **no MSI Center**, which matters on 2.0.7x, where there is no Silent scenario left to capture in the first place.
+- **Stated before it starts:** every address it may write, computed from your own model. It needs mains power and re-checks it every second, needs an explicit tick, restores your profile at the end and on Cancel, and stops itself if the CPU sits at 99 C. About five minutes, hot and loud, which is the measurement rather than a fault.
+- **A fourth performance mode, recorded and probed.** Some newer boards accept a fourth value in the profile register, shown by their MSI Center as a switch inside the top scenario. The signed model database can now carry that value per board, the app stops misreading that state as a profile change, and the Power test probes whether it can be set from outside: write, read back, subtract the sensor drift measured from two idle dumps taken beforehand, load, revert, read back again. Nothing writes it as a feature yet.
+- **MSI Stealth 16 AI+ B3WI** (`2631EMS1`) recognised, experimental ([#66](https://github.com/wygodad/ghostdeck/issues/66), [#67](https://github.com/wygodad/ghostdeck/issues/67), thanks @SteppinStone): fan curve hardware-verified, live fan RPM, and the first fourth performance value in the database. **146 models recognised.**
+
+**Full changelog:** [1.30.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.29.0 - Model updates that do not wait for a restart
 *2026-08-07*
 
