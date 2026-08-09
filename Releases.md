@@ -4,6 +4,22 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.31.0 - The Power test loads the GPU too, and checks itself
+*2026-08-10*
+
+Illustrated tour: **[What's new in GhostDeck 1.31.0](Whats-new-in-GhostDeck-1.31.0)**.
+
+- **The Power test loads the discrete graphics chip alongside the processor**, identically in every phase - a CPU-only load cannot see a profile that raises a power budget the two chips share, and on one AI-generation board that made three different modes read the same. The report header states which load the run had; a machine without a usable discrete GPU simply runs processor-only, stated. On the reference board the profiles became more distinguishable (Extreme vs Silent: 1.82x -> 1.98x). The thermal stop watches both chips.
+- **The baseline is measured twice**: BALANCED opens and closes the run, the repeat row prints the drift of the whole run, and a new *Baseline check* section says in words whether the comparison stands. A run carried by heat soak or running order now convicts itself. The load kernel was also steadied to identical work per block, removing a drift that could move a phase's figure by a few points.
+- **Report / verify opens on a start screen** - three tiles saying what each test answers, what it needs (two need MSI Center as a reference, the Power test needs nothing) and what it writes.
+- **Status shows the GPU core clock against its own ceiling** ("2280 MHz · 73 %"), read from Windows itself with no vendor software; a click-open **?** bubble names the adapter and explains the figure. The same themed, stay-until-dismissed bubbles now back every ? in the app.
+- **Vector 16 HX AI A2XWHG / A2XWIG (`15M3EMS1`) is Tested** ([#74](https://github.com/wygodad/ghostdeck/issues/74), thanks @xulu19861102-hub) - the **19th model confirmed on real hardware** and the first promoted on a measurement: Silent 84 % of Balanced's work at 4728 vs 5432 MHz, tachometers alive, curve verified.
+- **Fixed:** switching the UI language now updates the main tab strip, the sub-tab bars and captured captions in place instead of waiting for a restart.
+
+**Full changelog:** [1.31.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.30.2 and v1.30.3 - Making the power test tell the truth about itself
 *2026-08-07*
 
