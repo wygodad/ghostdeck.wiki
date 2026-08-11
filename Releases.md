@@ -4,6 +4,20 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.32.0 - Refresh controls follow your panel, and "unsupported" says why
+*2026-08-11*
+
+Illustrated tour: **[What's new in GhostDeck 1.32.0](Whats-new-in-GhostDeck-1.32.0)**.
+
+- **Every refresh-rate control targets the built-in panel** ([#69](https://github.com/wygodad/ghostdeck/issues/69)): with an external monitor set as primary, the Power card, scenes, the AC/battery auto-switch and `--refresh` no longer retune the wrong screen. The card names the display it controls (EDID name when the panel reports one), and the page follows dock/undock and display-mode switches live.
+- **Scenes remember WHICH physical display their rate was chosen for** (via the monitor's stable `monitorDevicePath` identity) and skip it when a different display is being controlled - a scene saved against an external monitor never retunes the panel after undocking. Re-save an older scene once to bind the identity.
+- **The startup probe says WHY there is no EC control** instead of one generic "unsupported": a fresh Windows install missing the MSI WMI schema is named as such (fix: install MSI Center once - [the full story with measurements](https://github.com/wygodad/ghostdeck/blob/main/docs/MSI-WMI-SCHEMA.md)), a firmware that refuses the interface, denied access and momentary WMI failures (retried automatically) each get their own message. Hard failures land in `errors.log`, and diagnostics gained `wmi-interface.txt`.
+- **Model database:** `158NIMS1` now names both the Bravo 15 C7V and the Katana A15 AI B8VG and gained RPM addresses ([#80](https://github.com/wygodad/ghostdeck/issues/80), thanks @Lofre); the report forms gained an optional "Actual model (if different)" field.
+
+**Full changelog:** [1.32.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.31.0 - The Power test loads the GPU too, and checks itself
 *2026-08-10*
 
