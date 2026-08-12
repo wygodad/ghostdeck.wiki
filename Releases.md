@@ -4,6 +4,20 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.33.0 - Travel mode for the charge limit, and an SSD temperature alert
+*2026-08-12*
+
+Illustrated tour: **[What's new in GhostDeck 1.33.0](Whats-new-in-GhostDeck-1.33.0)**.
+
+- **Travel mode** (Settings → Power; `--travel <days|off>`): one click charges the battery to 100% for a trip and the previous limit returns on its own after 3/7/14/30 days (CLI: 1-90). The revert survives the app being off - it is caught up at the next start, even by a one-shot CLI call. Any manual limit change cancels the pending return, automatic scenes cannot defeat an active trip, and the charge limit is now re-applied after every wake (hibernation could silently drop it on some boards).
+- **SSD temperature alert** (Settings → Notifications, opt-in): watches the hottest drive through Windows storage APIs, so it works on every machine, including models without EC control. 30 s dwell, 5-minute cooldown, OSD + tray notification + change log.
+- **Notifications card**: the three groups are visually separated and a one-click **Restore defaults** resets the card.
+- **Tray temperature icons**: a sleeping GPU shows `--` instead of its icon vanishing.
+
+**Full changelog:** [1.33.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.32.0 - Refresh controls follow your panel, and "unsupported" says why
 *2026-08-11*
 
