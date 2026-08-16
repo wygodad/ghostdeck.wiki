@@ -4,6 +4,24 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.34.0 - Four views of your fan curve, and a sweep that measures the fans
+*2026-08-16*
+
+Illustrated tour: **[What's new in GhostDeck 1.34.0](Whats-new-in-GhostDeck-1.34.0)**.
+
+- **The Fan curve tab is now four views of one curve.** **Chart** (the editor, plus a live operating point, audibility zones, intent tiles derived from your model's factory curve, comparison layers and a points table you can type into), **Equalizer** (one fader per point, wheel for single steps), **Deck** (rotary dials with the factory shape as a ghost, and a crossfader that blends the whole curve between two shapes) and **In action**.
+- **In action draws the last hour of reality over your curve** - one dot per reading, temperature against what the fan really did - so you can see whether the laptop follows the curve at all. It never edits anything.
+- **Fan sweep**: holds the fans at 30/45/60/80/100 % for 6 s each, records the tachometers and the reaction time, and says in plain language what it found - whether each fan followed the command, whether one has a floor, whether they disagree, whether anything was slow to settle. It names the exact registers before writing them, borrows Balanced from Silent for the test and gives Silent back, and restores your curve and fan mode on every exit path. The last 30 runs are kept and can be re-opened and re-exported.
+- **Fifteen interface languages** - 日本語, 한국어, 中文（繁體）, Türkçe, Tiếng Việt, Bahasa Indonesia and Italiano join the previous eight, with every string translated and a CI gate that keeps it that way.
+- **Every release in Updates has a Wiki button** that opens its illustrated tour.
+- **Scrolling and resizing fixed properly** ([#9](https://github.com/wygodad/ghostdeck/discussions/9)): labels now scroll with the page they belong to, and the horizontal scrollbar that appeared after maximize/restore is gone. Both causes were measured, not guessed, and are written down in `docs/RENDERING.md`.
+- **A shortcut Windows refuses now says so** ([#92](https://github.com/wygodad/ghostdeck/issues/92)), instead of silently doing nothing; a fan spinning slower than its sensor can express no longer reports ~9958 RPM.
+- **Model database:** the GE66 Raider / GP66 Leopard gets its Balanced power limit right ([#52](https://github.com/wygodad/ghostdeck/issues/52), thanks @krystian-pytlik - measured, not assumed), and the Creator M14 A13VE is added as experimental ([#91](https://github.com/wygodad/ghostdeck/issues/91), thanks @otherpartsoftheworld-spec).
+
+**Full changelog:** [1.34.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.33.0 - Travel mode for the charge limit, and an SSD temperature alert
 *2026-08-12*
 
