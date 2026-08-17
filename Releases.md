@@ -4,6 +4,23 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.35.0 - GPL, a 2.5 MB download, and one manual update
+*2026-08-17*
+
+Illustrated tour: **[What's new in GhostDeck 1.35.0](Whats-new-in-GhostDeck-1.35.0)**.
+
+- **Install this one by hand.** The release file is now `GhostDeck-win-x64.exe`, so the updater in 1.34.0 cannot swap it for you: pressing Install reports a failed download and opens the release page. That is expected, your installed copy is left untouched, and updates after this one work normally again.
+- **The download is 2.5 MB instead of 160 MB.** GhostDeck no longer carries the entire .NET runtime inside the executable, so it needs the **[.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0)** installed - most machines already have it. Roughly sixty times smaller, and updates are correspondingly quicker.
+- **The code is now [GPL-3.0-or-later](https://github.com/wygodad/ghostdeck/blob/main/LICENSE).** Releases through v1.34.x were published under MIT for material the project had the right to license that way, and those grants remain in effect. For ordinary use nothing is restricted: free, no account, no telemetry. What changes is downstream - a modified version someone distributes has to be licensed on the same terms, with the corresponding source made available.
+- **Branding is handled separately from the code licence** ([TRADEMARK.md](https://github.com/wygodad/ghostdeck/blob/main/TRADEMARK.md), [LICENSE-ASSETS.md](https://github.com/wygodad/ghostdeck/blob/main/LICENSE-ASSETS.md)), so a modified build cannot present itself as the official one. Forks are welcome and always were.
+- **[THIRD-PARTY-NOTICES.md](https://github.com/wygodad/ghostdeck/blob/main/THIRD-PARTY-NOTICES.md)** records where the hardware knowledge came from: the upstream files referenced in [msi-ec](https://github.com/BeardOverflow/msi-ec) and [MControlCenter](https://github.com/dmitry-s93/MControlCenter), what hardware information was used from each, and the difference between where a mapping originated and whether it has since been confirmed on hardware. No source files are copied from either project.
+- **Any charge limit between 20 and 100 %** instead of three fixed steps, and GhostDeck now notices when something else changes the limit and follows it.
+- Banners are raster images now, and the weekly upstream comparison no longer treats two different battery-charge registers as interchangeable.
+
+**Full changelog:** [1.35.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.34.0 - Four views of your fan curve, and a sweep that measures the fans
 *2026-08-16*
 
