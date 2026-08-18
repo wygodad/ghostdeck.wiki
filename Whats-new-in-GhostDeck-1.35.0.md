@@ -35,7 +35,7 @@ The trade is the one-time runtime install. It is a Microsoft component used by a
 
 GhostDeck releases through v1.34.x were published under the MIT licence for material the project had the right to license under those terms, and existing MIT grants to such material remain in effect. From v1.35.0 onward GhostDeck is distributed under **[GPL-3.0-or-later](https://github.com/wygodad/ghostdeck/blob/main/LICENSE)**.
 
-**For ordinary use, the licence change does not restrict how you run GhostDeck.** You can use it at home or at work without asking anyone. It remains free, with no account, no telemetry and no paid tier, as it was before.
+**For ordinary use, the licence change does not restrict how you run GhostDeck.** You can use it at home or at work without asking anyone. It remains free, with no account, no telemetry and no paid tier.
 
 What changes is what happens downstream. Under MIT, material validly covered by that licence could be folded into proprietary software. Under the GPL people can still fork GhostDeck and even sell copies, but when they distribute a GPL-covered modified version they have to license it on the same terms and make the corresponding source available to whoever receives it. Improvements stay available rather than disappearing into someone's private build.
 
