@@ -4,6 +4,22 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.36.0 - Fan curves up to 150 %
+*2026-08-24*
+
+Illustrated tour: **[What's new in GhostDeck 1.36.0](Whats-new-in-GhostDeck-1.36.0)**.
+
+- **The fan-curve speed scale now reaches 150 %** - the same top MSI Center's own Advanced sliders allow (and MControlCenter permits for every model). Byte-proven on the reference GE78HX: MSI Center's Save stores 150 % as `0x96` in the curve table, and the fans audibly spin past their "100 %" level.
+- **All four views, the points table, presets and the fan sweep** cover the new range; the sweep gains a 150 % measurement step.
+- **Live fan readings above 100 % show as themselves** - a boost reading like 120 % is no longer displayed as 100 %.
+- **Built-in presets and intent tiles still never exceed 100 %** - the higher range is used only when you drag a slider there yourself. The ceiling is per model in the signed database, so a board can be lowered without a release if it ever proves to misbehave.
+- **The curve editor turns on for the Prestige 16 Studio / Summit E16 Flip** (`1594EMS1`), whose factory top slider is a genuine 130 %.
+- The chart audibility-zone labels no longer clip at 140 % display scaling.
+
+**Full changelog:** [1.36.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.35.0 - GPL, a 2.5 MB download, and one manual update
 *2026-08-17*
 
