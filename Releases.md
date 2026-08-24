@@ -15,6 +15,10 @@ Illustrated tour: **[What's new in GhostDeck 1.36.0](Whats-new-in-GhostDeck-1.36
 - **Built-in presets and intent tiles still never exceed 100 %** - the higher range is used only when you drag a slider there yourself. The ceiling is per model in the signed database, so a board can be lowered without a release if it ever proves to misbehave.
 - **The curve editor turns on for the Prestige 16 Studio / Summit E16 Flip** (`1594EMS1`), whose factory top slider is a genuine 130 %.
 - The chart audibility-zone labels no longer clip at 140 % display scaling.
+- **Six machines promoted to tested (23 → 28) and a 148th model recognised** - Creator M14 A13VE, Raider GE68 HX 14VIG / Vector 16 HX A13V, Stealth 14 Studio A13VF, Raider GE78 HX 14VHG, Katana GF66 12U / Sword 15 A12UC, Prestige 16 Studio / Summit E16 Flip, plus the new Vector A16 HX A8WIG - with verified curves and tachometers on several more boards. Details and thanks on the illustrated page; everything ships through the signed model database.
+- **Experimental writes are per model now** - the switch names the detected machine's firmware prefix and unlocks writes for that machine alone, instead of unlocking every unverified model at once.
+- **The tray's Fan curve submenu marks the active preset** ([#100](https://github.com/wygodad/ghostdeck/issues/100)) - decided from the live EC byte and the preset's points, and tray-applied presets mirror into the Fan curve tab.
+- **The comparison chips moved to their own full-width row**, with a Compare checkbox that hides the row when unused.
 
 **Full changelog:** [1.36.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
 
