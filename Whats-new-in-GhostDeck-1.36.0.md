@@ -26,6 +26,8 @@ And one board benefits immediately: **the Prestige 16 Studio / Summit E16 Flip (
 
 From [#100](https://github.com/wygodad/ghostdeck/issues/100): the tray's Fan curve submenu listed your presets but never showed which one was running. Now a check mark lands on "Auto (stock)" or on the preset that is actually live in the EC - and it stays truthful, because three things decide it:
 
+![The tray Fan curve submenu with the active state check-marked](images/v1360-tray-active-preset.jpg)
+
 - the **fan byte read at the moment the submenu opens** says whether a custom curve is engaged at all (so the mark survives profile switches);
 - the active preset is recognised **by its points**, not its name, so it is marked no matter whether you applied it from the tray or from the Fan curve tab - and a hand-edited curve matches no preset and ticks nothing;
 - applying a preset from the tray now **mirrors into the Fan curve tab** - the picker and the chart follow, so both surfaces tell the same story.
