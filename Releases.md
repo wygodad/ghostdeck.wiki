@@ -4,6 +4,29 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.37.0 - Windows power, Apex, and 20 more machines tested
+*2026-10-04*
+
+Illustrated tour: **[What's new in GhostDeck 1.37.0](Whats-new-in-GhostDeck-1.37.0)**.
+
+- **Windows power card** ([discussion #141](https://github.com/wygodad/ghostdeck/discussions/141)) - a **CPU turbo boost** switch (the hidden *Processor performance boost mode* of the active power plan; previous values saved per plan, shown, and restored with one click; the two power sources switchable separately) and the **Windows power mode**, set directly or on *Auto: profile* through an editable mapping. *Restore Windows settings* puts back everything the app changed. Documented Windows APIs, no EC involved - works on any laptop. CLI: `--turbo on|off|status`.
+- **Apex switch** ([#226](https://github.com/wygodad/ghostdeck/issues/226)) - on boards with a recorded fourth performance value the Extreme tile carries its own toggle; the first clean measurement came back at +34 % delivered work over Balanced, against +16 % for plain Extreme.
+- **Fan RPM on boards with 16-bit tachometers** ([#76](https://github.com/wygodad/ghostdeck/issues/76), [#90](https://github.com/wygodad/ghostdeck/issues/90), [#145](https://github.com/wygodad/ghostdeck/issues/145)) - twelve boards whose readout had to stay off now show their fan speed.
+- **Startup profile** ([discussion #178](https://github.com/wygodad/ghostdeck/discussions/178)) - "Last used", or one fixed profile applied at every app start.
+- **Your own profile order** ([discussion #101](https://github.com/wygodad/ghostdeck/discussions/101)) - Standard, By power, or any order; the tiles, the tray menu, the profile lists and "next profile" follow it.
+- **Microphone switch** ([discussion #231](https://github.com/wygodad/ghostdeck/discussions/231)) - mute the default Windows recording device from a brick, a hotkey (`Ctrl+Alt+F11`, off by default) or `--mic on|off`; works on any laptop.
+- **The firmware guard explains itself** ([#212](https://github.com/wygodad/ghostdeck/issues/212)) - after a BIOS update a card says what is paused and restores it with one button.
+- **Small editors redrawn as GhostDeck cards** - the scene editor, the schedule rule, the profile mapping and the name prompt: segments visible at once, card-styled lists, the missing part marked instead of a second message window.
+- **Drop-down lists drawn by the app** - the system list control is slow where other programs watch window events; on such a machine the Settings page now builds in 0.4 - 0.5 s instead of 2.8 s and the Fan curve page in under 0.05 s instead of 1.6 - 1.9 s.
+- **Settings: the Notifications tab is now Automation** and holds the scene schedule; the Start tiles show the Windows power mode, a switched-off turbo and the active schedule rules.
+- **Tray temperature icons answer the mouse like the main icon**, and a right-click on one no longer fails after the menu was rebuilt ([#205](https://github.com/wygodad/ghostdeck/issues/205)); long toasts wrap instead of stretching across the screen, and toast titles say "GhostDeck".
+- **Power test**: the "machine was not idle" check scales with the processor ([#146](https://github.com/wygodad/ghostdeck/issues/146)). The Super Battery register is written through its mask ([#170](https://github.com/wygodad/ghostdeck/issues/170)).
+- **20 machines promoted to tested (28 → 48) and eight new boards recognised (148 → 156)**, with verified curves, tachometers, corrected recipes and new retail names on many more. Details and thanks on the illustrated page; everything shipped through the signed model database as it happened.
+
+**Full changelog:** [1.37.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.36.0 - Fan curves up to 150 %
 *2026-08-24*
 
