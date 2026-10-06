@@ -4,6 +4,26 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.38.0 - Profiles from the taskbar, ghostdeck:// links, GhostDeck cards, the integrated GPU
+*2026-10-07*
+
+Illustrated tour: **[What's new in GhostDeck 1.38.0](Whats-new-in-GhostDeck-1.38.0)**. Missed 1.37.0 three days earlier? Its tour is **[here](Whats-new-in-GhostDeck-1.37.0)** - everything in it is in this version too.
+
+- **Taskbar jump list** - a right-click on the GhostDeck taskbar button, or on the pinned icon, lists the profiles in your order, every scene, Fan Boost on / off and the panic reset; a pinned GhostDeck carries the icon style chosen in Settings.
+- **`ghostdeck://` links** - `ghostdeck://scene/Gaming`, `ghostdeck://profile/silent`, `ghostdeck://fanboost/on/300` and every other state-changing command, for a Stream Deck, AutoHotkey, a shortcut or a browser; no plugin, no administrator prompt while the app runs (Settings → System switches the registration off).
+- **Fewer administrator prompts** - the exe no longer demands administrator rights at launch; the app asks for them itself when it really starts. A launch that only hands a command to the running app runs without a prompt. A scene, the overlay or the Windows-key lock asked for from the command line with no app running now starts the app.
+- **Every message from the tray is a GhostDeck card** - the update, announcements, the end of travel mode, a charge limit changed outside the app, the temperature and SSD alerts, refused shortcuts, a refused link; shown without taking the focus. The temperature and SSD alerts have two switchable channels (on-screen message, card), both on by default. The update card's "Install" opens the Updates tab with the download running.
+- **Integrated graphics card** ([discussion #101](https://github.com/wygodad/ghostdeck/discussions/101)) - on Status ("iGPU: 7 % · 1.9 GB") and as an overlay item; "GPU load" and "VRAM" now describe the discrete card alone, and the power test loads that card.
+- **CPU turbo boost and the microphone in scenes.**
+- **SSD temperature in the tray, and a colour marker on every temperature icon** ([discussion #150](https://github.com/wygodad/ghostdeck/discussions/150)) - bar / dot / corner / none, editable colours.
+- **CPU model in the overlay, clearer overlay labels** (CPU%, Frametime, CPU clock, Battery, Time left, Charge limit).
+- **The fan rings show the "curve target"** - the fan curve's target for the current temperature on MSI's 0-150 scale, with a help dot; the measured speed is the rpm readout under the rings.
+- **Settings refresh one card, not the page** (about 0.05 s instead of 0.4 s) and the tabs open without pauses.
+- **Fixed:** a CLI command sent to the running app was carried out twice (since 1.21); card titles keep their "&"; the language change no longer leaves old controls behind.
+- **Model database** (`DataVersion 20261011`, shipped as it happened): Katana 15 B13VGK named on `1585EMS1` ([#235](https://github.com/wygodad/ghostdeck/issues/235)), second confirmation of `15M1IMS2` ([#234](https://github.com/wygodad/ghostdeck/issues/234)), RPM readouts confirmed on `15Q3EMS1` and `15PKIMS1` ([#145](https://github.com/wygodad/ghostdeck/issues/145), [#228](https://github.com/wygodad/ghostdeck/issues/228), [#236](https://github.com/wygodad/ghostdeck/issues/236)).
+
+**Full changelog:** [1.38.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
 ## v1.37.0 - Windows power, Apex, and 20 more machines tested
 *2026-10-04*
 
