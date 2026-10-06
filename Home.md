@@ -6,6 +6,7 @@ Quiet, low-power **profile switching for MSI laptops** — it brings back the **
 - **[Supported models](https://github.com/wygodad/ghostdeck/blob/main/docs/SUPPORTED_MODELS.md)** — full per-firmware list (156 models).
 - **[How it works](https://github.com/wygodad/ghostdeck/blob/main/docs/TECHNICAL.md)** — technical deep-dive (EC bytes, fan modes, rendering).
 - **[Download the latest build](https://github.com/wygodad/ghostdeck/releases/latest)**
+- **[Automate it](Automating-GhostDeck-with-the-CLI)** — the command line, `ghostdeck://` links and the taskbar jump list.
 - **[Attachment policy](Attachment-policy)** — what you can (and can't) attach to issues and discussions.
 
 ### Help add your model
