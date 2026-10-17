@@ -18,7 +18,11 @@ Eleven shapes come built in, or load **your own PNG** (transparency kept, up to 
 
 ![Three looks: the default, a bold rim, a soft rotated one](images/v1390-crosshair-looks.png)
 
-Settings → Gaming now has two views behind one switch, *Gaming overlay* and *Crosshair*. The crosshair view shows the shapes as tiles, a preview on a dark and a light half, and the look card next to it.
+Settings → Gaming now opens on a **Start** view: one tile per feature with its state and a quick switch, the way the Settings Start page works. Behind the same switch sit the *Gaming overlay* view and the *Crosshair* view.
+
+![Settings → Gaming → Start](images/v1390-settings-gaming-start.png)
+
+The crosshair view is three cards: the crosshair itself (the switch, the hotkey with a jump to Shortcuts, the shapes as tiles, your own image, a preview on a dark and a light half), its look (presets, the GhostDeck colour palette or any colour, the sliders, position and click options) and sharing (the code, PNG and SVG export). A preset stays selected while you edit it, marked *(modified)*, and *Save* writes your changes back into it.
 
 ![Settings → Gaming → Crosshair](images/v1390-settings-crosshair.png)
 
