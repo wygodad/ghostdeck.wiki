@@ -4,6 +4,23 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.40.0 - A crosshair, MSI True Color, and the backup WMI path for older laptops
+*2026-10-18*
+
+Illustrated tour: **[What's new in GhostDeck 1.40.0](Whats-new-in-GhostDeck-1.40.0)**. Missed 1.38.0? Its tour is **[here](Whats-new-in-GhostDeck-1.38.0)** - everything in it is in this version too.
+
+- **Crosshair** ([discussion #247](https://github.com/wygodad/ghostdeck/discussions/247)) - drawn over any game as a small window that never takes the focus: eleven shapes or your own PNG, colour, size, rim, softness, rotation and offset, click effects, presets, share codes (`GDX1.…`), PNG / SVG export; a hotkey (`Ctrl+Alt+F12`, shipped disabled), the tile on Scenarios, the tray, a scene field, `--crosshair` and `ghostdeck://crosshair`. Settings → Gaming opens on a Start view with a tile per feature.
+- **MSI True Color profiles, experimental** ([discussion #150](https://github.com/wygodad/ghostdeck/discussions/150), [#204](https://github.com/wygodad/ghostdeck/discussions/204)) - sRGB, Gamer, Movie, Anti-Blue, Office, AdobeRGB, Display P3 switched from a card under Settings → System, the tray, a scene field, `--truecolor` and `ghostdeck://truecolor`. GhostDeck asks the running True Color application and reads the profile it records; off by default, confirmed on True Color 5.1.24.0 only, other versions through a one-click test on your own machine.
+- **Backup WMI path for older laptops** ([#48](https://github.com/wygodad/ghostdeck/issues/48), [#117](https://github.com/wygodad/ghostdeck/issues/117), [#230](https://github.com/wygodad/ghostdeck/issues/230)) - firmware of the Dragon Center generation refuses the EC control interface; on a model whose block layout is on record (GF65 Thin 10UE, Delta 15 A5EFK) GhostDeck now works through the device's data blocks: profiles, temperatures, fan duty and RPM, the fan curve on the GF65. A built-in path test unlocks switching on your machine; a laptop with the known layout but no entry runs in monitoring-only mode and "Report my model" captures the blocks. Guide: [Older MSI laptops: the backup WMI path](https://github.com/wygodad/ghostdeck/blob/main/docs/BACKUP-PATH.md).
+- **Sliders take the mouse wheel, the arrow keys and a double-click.**
+- **An older version no longer erases the settings of a newer one** (from this version on).
+- **Fixed:** Settings cards laid out for the width before the scrollbar; the language change left the "Report my model" window half translated; "Report my model" names the tile in MSI Center Pro and 2.0.49+; the power test report names a phase that did not run evenly.
+- **Model database** (`DataVersion 20261021`, shipped as it happened): Prestige 16 AI Studio B1VFG Tested on arrival ([#237](https://github.com/wygodad/ghostdeck/issues/237)), Titan 18 HX A14V / Raider 18 HX A14V ([#239](https://github.com/wygodad/ghostdeck/issues/239)) and Raider GE68 HX 14VGG ([#244](https://github.com/wygodad/ghostdeck/issues/244), [#245](https://github.com/wygodad/ghostdeck/issues/245)) promoted to Tested, Vector GP66 12UGS fan curve verified ([#249](https://github.com/wygodad/ghostdeck/issues/249), [#250](https://github.com/wygodad/ghostdeck/issues/250)), block layouts for the GF65 Thin 10UE and the Delta 15.
+
+**Full changelog:** [1.40.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.38.0 - Profiles from the taskbar, ghostdeck:// links, GhostDeck cards, the integrated GPU
 *2026-10-07*
 
