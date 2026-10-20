@@ -25,6 +25,7 @@ Each version has an illustrated tour. Every tour starts with a short recap of th
 
 | Version | Date | In short |
 |---|---|---|
+| **[1.41.0](Whats-new-in-GhostDeck-1.41.0)** | 2026-10-20 | Pick the exact turbo mode, a rebuilt Models tab, autostart on battery |
 | **[1.40.0](Whats-new-in-GhostDeck-1.40.0)** | 2026-10-18 | A crosshair, MSI True Color, and the backup WMI path for older laptops |
 | **[1.38.0](Whats-new-in-GhostDeck-1.38.0)** | 2026-10-07 | Profiles from the taskbar, ghostdeck:// links, GhostDeck cards, the integrated GPU |
 | **[1.37.0](Whats-new-in-GhostDeck-1.37.0)** | 2026-10-04 | Windows power, Apex, and 20 more machines tested |

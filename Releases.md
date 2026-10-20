@@ -4,6 +4,21 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.41.0 - Pick the exact turbo mode, a rebuilt Models tab, autostart on battery
+*2026-10-20*
+
+Illustrated tour: **[What's new in GhostDeck 1.41.0](Whats-new-in-GhostDeck-1.41.0)**. Missed 1.40.0? Its tour is **[here](Whats-new-in-GhostDeck-1.40.0)** - everything in it is in this version too.
+
+- **Choose the exact CPU turbo mode** ([#221](https://github.com/wygodad/ghostdeck/issues/221), [discussion #141](https://github.com/wygodad/ghostdeck/discussions/141)) - two lists with every mode your Windows offers, plugged in and on battery, each with a plain description and an icon for what it really does (less power, turbo, max turbo, asks for more); the turbo switch, hotkey, scenes and `--turbo` work as before; the **By profile** table sets the turbo modes per GhostDeck profile; a help card explains every mode and autonomous mode. Guide: [docs/WINDOWS-POWER.md](https://github.com/wygodad/ghostdeck/blob/main/docs/WINDOWS-POWER.md).
+- **Models tab in five sub-tabs** - Start (your laptop, the database in numbers, growth, closest to tested, recent changes), List (filters, NEW badge, row details), Features, Series and Community, all computed from the signed model database.
+- **Hardware readings unavailable** - after more than 10 seconds without readings, the tray, the overlay and Status show a dash instead of frozen numbers, and the change log records the gap.
+- **Fixed:** Start with Windows on battery and Fan Boost auto-off for Fan Boost switched on outside the app ([#172](https://github.com/wygodad/ghostdeck/issues/172)); "Show it there" on laptops with Modern Standby; the Windows power state in the power test and backup path test reports ([#236](https://github.com/wygodad/ghostdeck/issues/236), [#230](https://github.com/wygodad/ghostdeck/issues/230)); MSI Center 2.0.49+ "ECO-Silent" note in the diagnostic scripts; CLI help.
+- **Model database** (`DataVersion 20261026`, shipped as it happened): GF65 Thin 10UE Tested through the backup WMI path ([#230](https://github.com/wygodad/ghostdeck/issues/230)), dates and report numbers for every model, credits and a verified curve ([#254](https://github.com/wygodad/ghostdeck/issues/254), [#256](https://github.com/wygodad/ghostdeck/issues/256), [#258](https://github.com/wygodad/ghostdeck/issues/258), [#260](https://github.com/wygodad/ghostdeck/issues/260)).
+
+**Full changelog:** [1.41.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.40.0 - A crosshair, MSI True Color, and the backup WMI path for older laptops
 *2026-10-18*
 
