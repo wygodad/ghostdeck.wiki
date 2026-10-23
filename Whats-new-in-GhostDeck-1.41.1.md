@@ -9,6 +9,8 @@ version, set the date and add the Releases.md row (then gen_home.py) when the re
 
 This release is about **display scaling**. On a laptop set to about 200 % in Windows, parts of GhostDeck cut their text off: the window grew, but a few boxes and buttons kept their 100 % size. Every page has been gone through at 100, 150, 200 and 250 %, so text and icons fit at any scale. The report came from a Turkish Windows at about 200 % in [issue #172](https://github.com/wygodad/ghostdeck/issues/172) (thanks **@UzaydaGezen**).
 
+![Turkish Windows at 200 %, before and after: the heading keeps its dotted and dotless capitals, and the switches grow with the text next to them](images/1_41_1_before_after_200.png)
+
 ---
 
 ## Text that fits at any display scale
