@@ -59,6 +59,12 @@ Some older MSI laptops do not answer the usual MSI interface, and GhostDeck read
 
 ---
 
+## Crosshair presets from the tray
+
+Once you have saved a crosshair preset, the tray's **Crosshair** entry becomes a submenu like *Scenes*: the on/off switch on top, then one entry per preset with a dot on the active one. Picking a preset loads it and shows the crosshair, the same as `--crosshair preset "Name"` on the command line. Settings → System → *Tray menu* has two more switches, for the gaming overlay entries and for the crosshair entry, so the menu shows only what you use.
+
+---
+
 ## Model database
 
 Shipped as it happened, through the signed database, without waiting for this release:
