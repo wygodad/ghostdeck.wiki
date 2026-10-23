@@ -55,7 +55,7 @@ Every long dash in the app's texts, in all 15 languages, became a short dash or 
 
 ## Older laptops: recognised in every scenario
 
-Some older MSI laptops do not answer the usual MSI interface, and GhostDeck reads them through the [backup path](https://github.com/wygodad/ghostdeck/blob/main/docs/BACKUP-PATH.md). A laptop that is not in the database yet is recognised by the layout of its data blocks, checked against a few values that stay the same on every known board. One of them turned out to follow the MSI Center scenario ([#268](https://github.com/wygodad/ghostdeck/issues/268)), so a laptop started in Balanced or Extreme showed temperatures only, without fan readings and without the offer to send a report. The check no longer uses that value ([#257](https://github.com/wygodad/ghostdeck/issues/257)).
+Some older MSI laptops do not answer the usual MSI interface, and GhostDeck reads them through the [backup path](https://github.com/wygodad/ghostdeck/blob/main/docs/BACKUP-PATH.md). A laptop that is not in the database yet is recognised by the layout of its data blocks, checked against a few values. One of them follows the MSI Center scenario ([#268](https://github.com/wygodad/ghostdeck/issues/268)), so a laptop started in Balanced or Extreme showed temperatures only, without fan readings and without the offer to send a report. The check no longer uses that value ([#257](https://github.com/wygodad/ghostdeck/issues/257)).
 
 ---
 
