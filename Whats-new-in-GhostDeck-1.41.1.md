@@ -53,9 +53,17 @@ Every long dash in the app's texts, in all 15 languages, became a short dash or 
 
 ---
 
+## Older laptops: recognised in every scenario
+
+Some older MSI laptops do not answer the usual MSI interface, and GhostDeck reads them through the [backup path](https://github.com/wygodad/ghostdeck/blob/main/docs/BACKUP-PATH.md). A laptop that is not in the database yet is recognised by the layout of its data blocks, checked against a few values that stay the same on every known board. One of them turned out to follow the MSI Center scenario ([#268](https://github.com/wygodad/ghostdeck/issues/268)), so a laptop started in Balanced or Extreme showed temperatures only, without fan readings and without the offer to send a report. The check no longer uses that value ([#257](https://github.com/wygodad/ghostdeck/issues/257)).
+
+---
+
 ## Model database
 
 Shipped as it happened, through the signed database, without waiting for this release:
 
 - **MSI Vector GP68 HX 13V** (`15M1IMS1`) promoted to **Tested**: the scenario capture matches a real Silent 1:1, the fan curve is confirmed a second time and the power test is clean (Silent did 81 % of Balanced's work, Extreme 7 % more) ([#262](https://github.com/wygodad/ghostdeck/issues/262), [#263](https://github.com/wygodad/ghostdeck/issues/263), [#264](https://github.com/wygodad/ghostdeck/issues/264), thanks **@mara-zhu**).
 - **MSI Katana 17 HX B14WGK** (`17L7EMS1`): fan curve verified ([#266](https://github.com/wygodad/ghostdeck/issues/266), thanks **@kaszaslevi04**).
+- **MSI Katana 17 HX B14WFK** added to the B14WGK entry, the same board ([#269](https://github.com/wygodad/ghostdeck/issues/269), thanks **@brnxt0**).
+- **MSI Thin 15 B12UCX / B12VE** (`16R8IMS2`): a third owner's clean power test confirms stable switching ([#271](https://github.com/wygodad/ghostdeck/issues/271), thanks **@skinthread**).
