@@ -80,8 +80,10 @@ Every long dash in the app's texts, in all 15 languages, became a short dash or 
 ## Settings
 
 - The results of a settings backup import or export, and of saving the diagnostics package, are GhostDeck cards now, like every other message of the app. A refused backup says what was wrong with the file.
-- **Copies of your settings, kept by the app.** GhostDeck keeps up to 50 copies of its settings file in its own folder: one at start whenever the file changed, one before every import, one when you click *Save a copy now*, and one of a file it could not read. Settings → System → Backup lists them with the date and the reason, and *Restore* puts the chosen one back. A settings file the app cannot read is no longer replaced by defaults without a word: it is kept as a copy, the reason goes to the error log, and the last good copy is one Restore away.
+- **Copies of your settings, kept by the app.** GhostDeck keeps copies of its settings file in its own folder: one at start whenever a preference changed, one before every import, one when you click *Save a copy now*, and one of a file it could not read. Settings → System → Backup lists them with the date and the reason, *Restore* puts the chosen one back and *Delete* removes one; you choose how many stay (50 to 150), the oldest go when there are more. A settings file the app cannot read is no longer replaced by defaults without a word: it is kept as a copy, the reason goes to the error log, and the last good copy is one Restore away.
 - After an import or a restore every page of the window is built again, so the imported scenes, presets and the rest show up at once instead of after a restart.
+![Settings → System → Backup: the copies kept by the app, with Restore, Save a copy now and Delete, and how many stay](images/1_41_1_backup_copies.png)
+
 - **The complete change history in a file.** The in-app list shows the last 300 entries; every entry is now also written to a text file per year in the app folder, which the app never trims. *Full log…* → *Open history file* opens it.
 
 ---
