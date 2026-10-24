@@ -84,6 +84,8 @@ Every long dash in the app's texts, in all 15 languages, became a short dash or 
 - After an import or a restore every page of the window is built again, so the imported scenes, presets and the rest show up at once instead of after a restart.
 ![Settings → System → Backup: the copies kept by the app, with Restore, Save a copy now and Delete, and how many stay](images/1_41_1_backup_copies.png)
 
+![The question before a restore: Restore / Cancel, as a GhostDeck card](images/1_41_1_backup_restore_card.png)
+
 - **The complete change history in a file.** The in-app list shows the last 300 entries; every entry is now also written to a text file per year in the app folder, which the app never trims. *Full log…* → *Open history file* opens it.
 
 ---
