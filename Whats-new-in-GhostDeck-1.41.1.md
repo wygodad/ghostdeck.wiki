@@ -95,6 +95,30 @@ Status → Change log now holds **everything the app ever logged**, not the last
 
 ![Status → Change log: search, range, sortable columns, the time in full](images/1_41_1_change_log.png)
 
+Where an entry goes and what the sub-tab reads:
+
+```mermaid
+flowchart LR
+    subgraph E["An event"]
+        E1[Panel, tray, hotkey]
+        E2[Scene, schedule, battery rule]
+        E3[CLI: in the app or one-shot]
+        E4[External change, alert, firmware]
+    end
+    E1 & E2 & E3 & E4 --> ADD[ChangeLog.Add]
+    ADD --> MEM[(In-app list: the last 300)]
+    MEM --> CJ[(changelog.json<br/>the whole list, rewritten)]
+    ADD --> HL[(history-year.log<br/>one line appended, never trimmed)]
+    MEM --> TRAY[Tray menu, diagnostics package]
+    MEM --> MERGE{{ChangeLog.Everything<br/>one entry per time-to-the-second + source + detail}}
+    HL --> MERGE
+    MERGE --> VIEW[Status → Change log<br/>range, search, sort, 200 rows + more on scroll]
+    HL --> OPEN[Open history file]
+    START[Start] -.BackfillHistory: entries the files lack.-> HL
+    CLR[Clear the history] -.copy to backups/history-moment/ first.-> HL
+```
+
+
 ---
 
 ## Commands and scenes
