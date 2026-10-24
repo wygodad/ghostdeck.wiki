@@ -4,6 +4,28 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.42.0 - A verified updater, real command results, text that fits at any display scale
+*2026-10-24*
+
+Illustrated tour: **[What's new in GhostDeck 1.42.0](Whats-new-in-GhostDeck-1.42.0)**. Missed 1.41.0? Its tour is **[here](Whats-new-in-GhostDeck-1.41.0)** - everything in it is in this version too.
+
+- **Security hardening** - the in-app updater verifies the signature and the version of the downloaded release before anything is replaced, and a swap that fails puts the previous version back; the command channel reads with a length cap and a deadline, and every command reports its real result; a settings backup is imported all or nothing; the build and release workflows reference every GitHub action by its commit. The code behind these paths went through an independent security review in October 2026. What is signed and what the app checks, on one page: [Security](Security).
+- **Text that fits at any display scale** ([#172](https://github.com/wygodad/ghostdeck/issues/172), thanks @UzaydaGezen) - every page gone through at 100, 150, 200 and 250 %: boxes, rows and buttons grow with their text, lists are as wide as their longest value, long labels wrap, the header icon buttons, help dots, swatches, slider handles and list arrows grow with the scale; the on/off switches grow by a quarter and the Status gauges by half of the scale's growth.
+- **Turkish headings in capitals** - "PİL SAĞLIĞI" instead of "PİL SAĞLıĞı": headings follow the rules of the selected language.
+- **On-screen notifications at 125-150 %** - a short title stays on one line, "75°C" is never split, the title and the message start in the same column.
+- **Older laptops recognised in every scenario** ([#257](https://github.com/wygodad/ghostdeck/issues/257), [#268](https://github.com/wygodad/ghostdeck/issues/268)) - the layout check no longer uses a value that follows the MSI Center scenario, so a laptop started in Balanced or Extreme shows its fan readings and gets the offer to send a report.
+- **Crosshair presets from the tray** - the tray's *Crosshair* entry becomes a submenu once a preset exists; Settings → System → *Tray menu* gets switches for the gaming overlay entries and for the crosshair entry.
+- **Updates tab** - a long status wraps beside the buttons or goes under them, the release history moves down, the buttons grow with the scale and their text; the download block keeps one place while the percentage counts up, and "Checking the signature…" follows the download.
+- **Copies of your settings, kept by the app** - up to 150 copies in the app folder (at start when a preference changed, before every import, by hand), *Restore* and *Delete* on the Backup card; a settings file the app cannot read is kept, not replaced.
+- **The complete change history on Status** - every entry in a file the app never trims; the Change log tab shows all of it with a range, a search field, sortable columns and rows that come in as you scroll; *Clear the history* copies everything first. Guide: [CHANGE-HISTORY.md](https://github.com/wygodad/ghostdeck/blob/main/docs/CHANGE-HISTORY.md).
+- **Settings messages as GhostDeck cards** - backup import and export and the diagnostics package report in cards, like every other message of the app; after an import every page is built again, so scenes and presets show at once.
+- **Fixed:** in-app updates in folders with national letters in the path; the power test puts the starting profile back after a partly written profile and reports a failed restore; every long dash in the app's texts became a short dash or a comma.
+- **Model database** (`DataVersion 20261029`, shipped as it happened): Vector GP68 HX 13V promoted to Tested ([#262](https://github.com/wygodad/ghostdeck/issues/262), [#263](https://github.com/wygodad/ghostdeck/issues/263), [#264](https://github.com/wygodad/ghostdeck/issues/264)), Katana 17 HX B14WGK fan curve verified ([#266](https://github.com/wygodad/ghostdeck/issues/266)), Katana 17 HX B14WFK added to that entry ([#269](https://github.com/wygodad/ghostdeck/issues/269)), a third clean power test on the Thin 15 B12UCX / B12VE ([#271](https://github.com/wygodad/ghostdeck/issues/271)).
+
+**Full changelog:** [1.42.0](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+
+---
+
 ## v1.41.0 - Pick the exact turbo mode, a rebuilt Models tab, autostart on battery
 *2026-10-20*
 

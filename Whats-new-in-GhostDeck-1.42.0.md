@@ -1,10 +1,6 @@
-<!-- DRAFT, not published. Working version number 1.41.1: rename the file and the title to the real
-version (1.42.0 planned), set the date and add the Releases.md row (then gen_home.py) when the release is
-tagged. The security sections come from DOC/wydanie-1.42.0/Whats-new-in-GhostDeck-1.42.0.md. -->
+# What's new in GhostDeck 1.42.0
 
-# What's new in GhostDeck 1.41.1
-
-*Draft* · [Full changelog](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+*2026-10-24* · [Full changelog](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
 
 > **Missed 1.41.0?** It came out on 2026-10-20: pick the **exact CPU turbo mode** Windows offers, plugged in and on battery, and per profile; the **Models tab** rebuilt into five sub-tabs; and a clear notice when **Windows stops answering the hardware readings**. Its tour is **[here](Whats-new-in-GhostDeck-1.41.0)** - everything in it is in this version too.
 

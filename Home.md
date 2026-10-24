@@ -13,9 +13,11 @@ This page lists **every page of this wiki**. New pages are added here and in the
 | ⬇️ | **[Download the latest build](https://github.com/wygodad/ghostdeck/releases/latest)** | One portable, signed `GhostDeck.exe`; no installer, no services. |
 | 🗞️ | **[Release notes](Releases)** | What changed in each version, newest first, with a link to the illustrated tour of each one. |
 | 🧭 | **[Older MSI laptops: the backup WMI path](https://github.com/wygodad/ghostdeck/blob/main/docs/BACKUP-PATH.md)** | For the Dragon Center generation (Delta 15, GF65 Thin, GS75 and relatives): what you will see, what to do, and how it works. |
+| 🕘 | **[The change history](https://github.com/wygodad/ghostdeck/blob/main/docs/CHANGE-HISTORY.md)** | Where every change the app made is kept, what Status → Change log shows, how to clear it with a copy first. |
 | 💻 | **[Supported models](https://github.com/wygodad/ghostdeck/blob/main/docs/SUPPORTED_MODELS.md)** | Every recognised firmware with its support tier, generated from the code. |
 | ❓ | **[FAQ](https://github.com/wygodad/ghostdeck/blob/main/docs/FAQ.md)** | The questions people actually ask, with sources: fans, Silent, MSI Center, "unsupported", safety. |
 | ⌨️ | **[Automating GhostDeck with the CLI](Automating-GhostDeck-with-the-CLI)** | The command line, `ghostdeck://` links and the taskbar jump list, for Stream Deck, AutoHotkey and scripts. |
+| 🔐 | **[Security](Security)** | What the project signs, what the app verifies before it acts, what it writes to your hardware, and how to report a problem. |
 | 📎 | **[Attachment policy](Attachment-policy)** | What you can and cannot attach to issues and discussions. |
 | 🔬 | **[How it works](https://github.com/wygodad/ghostdeck/blob/main/docs/TECHNICAL.md)** | The technical reference: EC registers, recipes, measurements, one numbered section per shipped change. |
 
@@ -25,6 +27,7 @@ Each version has an illustrated tour. Every tour starts with a short recap of th
 
 | Version | Date | In short |
 |---|---|---|
+| **[1.42.0](Whats-new-in-GhostDeck-1.42.0)** | 2026-10-24 | A verified updater, real command results, text that fits at any display scale |
 | **[1.41.0](Whats-new-in-GhostDeck-1.41.0)** | 2026-10-20 | Pick the exact turbo mode, a rebuilt Models tab, autostart on battery |
 | **[1.40.0](Whats-new-in-GhostDeck-1.40.0)** | 2026-10-18 | A crosshair, MSI True Color, and the backup WMI path for older laptops |
 | **[1.38.0](Whats-new-in-GhostDeck-1.38.0)** | 2026-10-07 | Profiles from the taskbar, ghostdeck:// links, GhostDeck cards, the integrated GPU |
