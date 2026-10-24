@@ -86,7 +86,14 @@ Every long dash in the app's texts, in all 15 languages, became a short dash or 
 
 ![The question before a restore: Restore / Cancel, as a GhostDeck card](images/1_41_1_backup_restore_card.png)
 
-- **The complete change history in a file.** The in-app list shows the last 300 entries; every entry is now also written to a text file per year in the app folder, which the app never trims. *Full log…* → *Open history file* opens it.
+
+---
+
+## Change history
+
+Status → Change log now holds **everything the app ever logged**, not the last 300 entries: every entry also goes to a text file per year in the app folder, which the app never trims, and the sub-tab reads it back. A search field filters as you type over the time, the source, the written bytes and the readback; a range picks today, 7 days, 30 days or all; a click on a column header sorts. Rows light up under the mouse like the Models tab, and the time shows in full. The newest 200 rows are on screen; *Show 200 older* adds the next 200, so a history of thousands never draws at once. *Copy shown* copies the rows on screen, *Open history file* opens the year's file. The separate "Full log" window is gone; the tray's *Change log* entry opens this sub-tab.
+
+![Status → Change log: search, range, sortable columns, the time in full](images/1_41_1_change_log.png)
 
 ---
 
