@@ -44,6 +44,30 @@ Every MSI laptop GhostDeck knows keeps **two fan-curve tables** in its controlle
 
 The whole story in plain language, with the technical part at the end: [docs/TWO-FAN-TABLES.md](https://github.com/wygodad/ghostdeck/blob/main/docs/TWO-FAN-TABLES.md); a matching [FAQ entry](https://github.com/wygodad/ghostdeck/blob/main/docs/FAQ.md#my-laptop-has-one-fan-and-it-never-slows-below-2700-rpm-whatever-curve-i-set-why).
 
+## Games: how even the frames were, an FPS snapshot key and a low-FPS alert
+
+Average FPS hides the thing you actually feel. A game can average 140 FPS and still hitch, because a handful of slow frames is lost in the average. Three additions look at the frames themselves.
+
+**How even the frames were.** After a game, the session popup now shows the median frame time, how fast 95 % of the frames were, the *0.1% low* and a small strip of how long the frames took, with the slow ones in red.
+
+![The game-session popup with the new frame-time line and strip](images/v1430-session-popup-pacing.png)
+
+In **Status → Gaming**, pick a saved game and you get the same data as a full chart you can read without knowing anything about frame times. Every bar is a group of frames that took the same time; its height is how many there were, with the count on the vertical axis. The horizontal axis gives both the time and what it means in frames per second (*16 ms / 60 fps*, *25 ms / 40 fps*). A bubble always points at the tallest bar, and clicking a bar highlights it and shows its exact number of frames until you click it again. Blue is smooth, red is a stutter you can see on screen. The live part of the tab (current FPS and the 60-second chart) stays where it was, above.
+
+![The frame spread of a saved game: the bubble at the tallest bar and a clicked bar of 12 frames slower than 50 ms](images/v1430-frame-spread-chart.png)
+
+The **?** next to the title opens a short card that explains the chart in plain words: one bar, its height, left is faster, what the colours mean and what a good game looks like.
+
+![The help card of the chart](images/v1430-frame-spread-help.png)
+
+The new values are also in the JSON and CSV export. Games saved before this version keep their numbers; the chart needs a game played with this version.
+
+**FPS snapshot on a key.** Press **Ctrl+Shift+F12** during a game and GhostDeck saves a small text file on your Desktop with the last 30 seconds: FPS now and on average, 1% low, frame times, stutters, CPU and GPU temperatures, fan speeds and the active profile. A toast names the file. Handy for a bug report or to compare two settings; the key can be changed in Settings → Hotkeys.
+
+**Low-FPS alert.** Settings → Gaming → Gaming overlay → *Low-FPS alert*: pick 30, 45, 60, 90 or 120 FPS (off by default). When the game you are playing falls below it for three seconds, a toast says how low it went, with the CPU and GPU temperature at that moment, so you can tell a hot laptop from a heavy scene. It stays quiet in menus and loading screens until the game has once reached your threshold, and it speaks at most once a minute.
+
+These three come from the roadmap (frame pacing, snapshot key and alert).
+
 ## Smaller things
 
 - **Panic reset keeps its language.** After switching the interface language in Settings, the Panic reset button on the Scenarios tab kept its old caption while everything around it changed. Fixed, together with the scene buttons and the backlight segments on that tab ([#172](https://github.com/wygodad/ghostdeck/issues/172)).
