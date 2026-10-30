@@ -52,11 +52,15 @@ Average FPS hides the thing you actually feel. A game can average 140 FPS and st
 
 ![The game-session popup with the new frame-time line and strip](images/v1430-session-popup-pacing.png)
 
-In **Status → Gaming**, pick a saved game and you get the same data as a full chart you can read without knowing anything about frame times. Every bar is a group of frames that took the same time; its height is how many there were, with the count on the vertical axis. The horizontal axis gives both the time and what it means in frames per second (*16 ms / 60 fps*, *25 ms / 40 fps*). A bubble always points at the tallest bar, and clicking a bar highlights it and shows its exact number of frames until you click it again. Blue is smooth, red is a stutter you can see on screen. The live part of the tab (current FPS and the 60-second chart) stays where it was, above.
+In **Status → Gaming**, pick a saved game and you get the same data as a full chart you can read without knowing anything about frame times. Every bar is a group of frames that took the same time; its height is how many there were, with the count on the vertical axis. The horizontal axis gives both the time and what it means in frames per second (*16 ms / 60 fps*, *25 ms / 40 fps*). A bubble always points at the tallest bar, a red one says how many stutters the game had, and clicking a bar highlights it and shows its exact number of frames until you click it again. Blue is smooth; red means a frame took more than twice as long as a typical frame of that game (at least 25 ms), and the legend says what that is in frames per second for the game you picked. The live part of the tab (current FPS and the 60-second chart) stays where it was, above.
 
-![The frame spread of a saved game: the bubble at the tallest bar and a clicked bar of 12 frames slower than 50 ms](images/v1430-frame-spread-chart.png)
+![The frame spread of a real 2-minute game: most frames at 16 ms, a clicked bar at 1 ms and 30 stutters](images/v1430-frame-spread-chart.png)
 
-The **?** next to the title opens a short card that explains the chart in plain words: one bar, its height, left is faster, what the colours mean and what a good game looks like.
+In a real game almost every frame lands in one or two bars, so with true heights the rare slow frames are only a line. The **All frames visible** switch squeezes the height (every step of the axis is ten times more) so they show up; a note under the title says so, and the bubbles still give the real numbers.
+
+![The same game with All frames visible](images/v1430-frame-spread-all-frames.png)
+
+The **?** next to the title opens a short card that explains the chart in plain words: one bar, its height, left is faster, what the colours mean, what the switch does and what a good game looks like. The stutter count is the same number in the chart, the popup, the table and the export.
 
 ![The help card of the chart](images/v1430-frame-spread-help.png)
 
