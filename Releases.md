@@ -4,6 +4,22 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.43.0 - The two-table fan test, a switch for single-fan laptops, and how even the frames were
+*2026-10-30*
+
+Illustrated tour: **[What's new in GhostDeck 1.43.0](Whats-new-in-GhostDeck-1.43.0)**. Missed 1.42.0? Its tour is **[here](Whats-new-in-GhostDeck-1.42.0)** - everything in it is in this version too.
+
+- **The two-table test** ([#224](https://github.com/wygodad/ghostdeck/issues/224), [#293](https://github.com/wygodad/ghostdeck/issues/293), thanks @DeimosCreator) - every MSI laptop keeps two fan-curve tables even with one fan, and that fan listens to both. A new sub-tab on the Report page (the fourth card on its start screen) writes six pairs of flat values into the two tables, records the fan and says whether it follows table 1, table 2 or the higher of the two; the report goes to the clipboard, to a file you can open with a click, and to a new GitHub form. The same run sits on the Fan curve page's In action view next to the sweep.
+- **"Write to both fan tables"** - an experimental, opt-in switch for single-fan laptops: your one curve goes into both tables, so the fan can slow below the factory minimum. A consent card explains what changes, table 2 is saved when the switch goes on and restored when it goes off. The whole story: [docs/TWO-FAN-TABLES.md](https://github.com/wygodad/ghostdeck/blob/main/docs/TWO-FAN-TABLES.md).
+- **How even the frames were** - after a game, the session popup shows the median frame time, the 95 % and 0.1 % lows and a strip of frame times; Status → Gaming draws the frame spread of a saved game as a chart with an *All frames visible* switch, bubbles, a help card and one stutter count shared by chart, popup, table and export.
+- **FPS snapshot on Ctrl+Shift+F12** - a text file on the Desktop with the last 30 seconds: FPS, 1 % low, frame times, stutters, temperatures, fan speeds and the profile.
+- **Low-FPS alert** - Settings → Gaming: pick a threshold and a toast tells you when a game falls below it for three seconds, with the temperatures at that moment.
+- **Fan curve, In action** ([#172](https://github.com/wygodad/ghostdeck/issues/172), thanks @UzaydaGezen) - readings whose labels would overlap form one group with a range and a count; the Models tab marks your own variant inside a shared entry name.
+- **Fixed:** Report page rows, labels and the progress bar at 200 % display scale; the Panic reset caption after a language switch; the Turkish Extreme tile.
+- **Model database** (shipped as it happened, up to 20261119): Cyborg 15 AI A1VFK / A1VEK, Raider GE68HX 13V and Creator 16 AI Studio A1VHG promoted to Tested (57 Tested, 159 recognised); fan RPM as 16-bit pairs on the Cyborg 15 A12VF / A13VF / A13VE and on the Raider GE78HX 13V / Vector 17 HX A14V; curves verified on four more models; GS66 Stealth and GE66 Raider 10SF on the backup path.
+
+---
+
 ## v1.42.0 - A verified updater, real command results, text that fits at any display scale
 *2026-10-24*
 

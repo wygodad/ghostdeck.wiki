@@ -1,6 +1,6 @@
 # What's new in GhostDeck 1.43.0
 
-*DATE* · [Full changelog](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+*2026-10-30* · [Full changelog](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
 
 > **Missed 1.42.0?** It came out on 2026-10-24: the in-app updater **verifies the signature and the version** of what it downloads and puts the previous version back when a swap fails, every command **reports its real result**, settings backups import all or nothing, and the whole interface was gone through at **100 to 250 % display scale**. Its tour is **[here](Whats-new-in-GhostDeck-1.42.0)** - everything in it is in this version too.
 
