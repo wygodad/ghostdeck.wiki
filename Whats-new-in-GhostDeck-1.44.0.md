@@ -44,7 +44,7 @@ The report is one small file a week: the app version, the language, the board fa
 
 ![What will be sent: the JSON tab](images/v1440-stats-report-json.png)
 
-What comes back is a weekly summary that the server **signs**; the app checks the signature before it shows a single number, so nobody can feed it made-up results. With the statistics on, the catalogue sorts **Popular / A-Z**, marks the three most placed widgets, and shows each widget's average rating, its votes and "in X % of dashboards".
+What comes back is a weekly summary that the server **signs**; the app checks the signature before it shows a single number, so nobody can feed it made-up results. The first report goes out right after you agree, the summary is refreshed every few hours and when you open the Statistics view, so the first numbers show up within hours of the release, not a week later. With the statistics on, the catalogue sorts **Popular / A-Z**, marks the three most placed widgets, and shows each widget's average rating, its votes and "in X % of dashboards".
 
 ## Statistics: what the community uses, on a map
 
