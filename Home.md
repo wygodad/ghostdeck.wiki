@@ -27,6 +27,7 @@ Each version has an illustrated tour. Every tour starts with a short recap of th
 
 | Version | Date | In short |
 |---|---|---|
+| **[1.44.0](Whats-new-in-GhostDeck-1.44.0)** | 2026-11 | The Dashboard: your own screen of widgets, and what the community uses |
 | **[1.43.0](Whats-new-in-GhostDeck-1.43.0)** | 2026-10-30 | The two-table fan test, a switch for single-fan laptops, and how even the frames were |
 | **[1.42.0](Whats-new-in-GhostDeck-1.42.0)** | 2026-10-24 | A verified updater, real command results, text that fits at any display scale |
 | **[1.41.0](Whats-new-in-GhostDeck-1.41.0)** | 2026-10-20 | Pick the exact turbo mode, a rebuilt Models tab, autostart on battery |

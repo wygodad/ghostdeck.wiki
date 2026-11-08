@@ -4,6 +4,19 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.44.0 - The Dashboard: your own screen of widgets, and what the community uses
+*2026-11*
+
+Illustrated tour: **[What's new in GhostDeck 1.44.0](Whats-new-in-GhostDeck-1.44.0)**. Missed 1.43.0? Its tour is **[here](Whats-new-in-GhostDeck-1.43.0)** - everything in it is in this version too.
+
+- **Dashboard tab** - a grid of widgets you arrange yourself: profile tiles, temperature and fan rings, CPU usage and clock, the fan curve with its live operating point and a trail, scenes, quick toggles with icons, memory and disks, the charge limit. Edit layout to drag, resize, remove and add, pick the grid density (Auto, 4, 5, 6 or 8 columns), a ⋯ on every tile for details and size. One painted surface, a 1.5 s tick that repaints only what moved. Settings → General picks the start tab.
+- **Catalogue and widget card** - every widget as a card with its picture, description and rating; the widget card opens from a tile's ⋯, a Catalogue card or the edit panel, with your five stars and the community's numbers.
+- **Anonymous weekly statistics, opt-in** - a consent card once after a start, the switch and *What we collect* / *Show what will be sent* in Settings → System. One small report a week with no identifier, no address, no names, no file or game names; a proof of work and a random salt on the way out, a **signed summary** on the way back that the app verifies before showing anything.
+- **What the community uses** - with the statistics on: Popular / A-Z in the catalogue, POPULAR badges, ratings and shares; the **Statistics view** with active installs week by week, a dot map of the world, languages and laptop models, a short entrance and hover details; the **Community tile** on the Dashboard. `--stats-demo` shows it all on a built-in sample.
+
+---
+
+
 ## v1.43.0 - The two-table fan test, a switch for single-fan laptops, and how even the frames were
 *2026-10-30*
 
