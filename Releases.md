@@ -5,7 +5,7 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 ---
 
 ## v1.44.0 - The Dashboard: your own screen of widgets, and what the community uses
-*2026-11*
+*2026-11-08*
 
 Illustrated tour: **[What's new in GhostDeck 1.44.0](Whats-new-in-GhostDeck-1.44.0)**. Missed 1.43.0? Its tour is **[here](Whats-new-in-GhostDeck-1.43.0)** - everything in it is in this version too.
 
@@ -13,6 +13,7 @@ Illustrated tour: **[What's new in GhostDeck 1.44.0](Whats-new-in-GhostDeck-1.44
 - **Catalogue and widget card** - every widget as a card with its picture, description and rating; the widget card opens from a tile's ⋯, a Catalogue card or the edit panel, with your five stars and the community's numbers.
 - **Anonymous weekly statistics, opt-in** - a consent card once after a start, the switch and *What we collect* / *Show what will be sent* in Settings → System. One small report a week with no identifier, no address, no names, no file or game names; a proof of work and a random salt on the way out, a **signed summary** on the way back that the app verifies before showing anything.
 - **What the community uses** - with the statistics on: Popular / A-Z in the catalogue, POPULAR badges, ratings and shares; the **Statistics view** with active installs week by week, a dot map of the world, languages and laptop models, a short entrance and hover details; the **Community tile** on the Dashboard. `--stats-demo` shows it all on a built-in sample.
+- **Also** - fan sweep findings with a "no gain above N %" line and the legend above the chart; a card before the two-table test on two-fan laptops, and a stopped fan counted as a low reading; the backup WMI path on the GE66 Raider 10SF, Delta 15 A5EFK and GF65 Thin 10SD / 10SDR / 10SE, keyboard backlight on the GF65 Thin 10UE, the firmware number read from the MSI_Software block; model database 20261203 with 160 models and 58 tested; the tray action lists in Settings → System shown whole.
 
 ---
 
