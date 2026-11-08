@@ -18,7 +18,7 @@ Outside edit mode every tile shows a small **⋯** while the cursor is on it, wi
 
 ![The tile menu](images/v1440-dashboard-tile-menu.png)
 
-The fan curve widget shows the operating point of each fan with a bubble, `64°C · fan 60%`, and the last three minutes as a trail of amber dots along the curve, the way the Fan curve page's *In action* view does. The quick toggles carry the Scenarios page's icons. Settings → General picks whether GhostDeck opens on Scenarios, as before, or on the Dashboard.
+The fan curve widget shows the operating point of each fan with a bubble, `64°C · fan 60%`, and the last three minutes as a trail of amber dots along the curve, the way the Fan curve page's *In action* view does. The quick toggles carry the Scenarios page's icons. The Dashboard is now the first tab and the one GhostDeck opens on; Settings → General brings Scenarios back as the start tab.
 
 Under the hood the tab is one painted surface: no child windows, and a 1.5 second tick that repaints only the widgets whose value changed. A dozen widgets cost the machine what one page used to.
 
