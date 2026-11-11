@@ -5,7 +5,7 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 ---
 
 ## v1.45.0 - Settings for the Dashboard's widgets, history charts, and layouts to save and share
-*2026-11*
+*2026-11-11*
 
 Illustrated tour: **[What's new in GhostDeck 1.45.0](Whats-new-in-GhostDeck-1.45.0)**. Missed 1.44.0? Its tour is **[here](Whats-new-in-GhostDeck-1.44.0)** - everything in it is in this version too.
 

@@ -1,6 +1,6 @@
 # What's new in GhostDeck 1.45.0
 
-*2026-11* · [Full changelog](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+*2026-11-11* · [Full changelog](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
 
 > **Missed 1.44.0?** It came out on 2026-11-08: the **Dashboard**, a tab you build yourself from widgets on a grid (profiles, temperature and fan rings, the fan curve with its live operating point, scenes, quick toggles, memory, the charge limit), and opt-in **anonymous statistics** that show what other GhostDeck users run: popular widgets and their ratings, a Statistics view with a dot map of the world, and a Community tile. The full tour is **[here](Whats-new-in-GhostDeck-1.44.0)**; everything in it is in this version too.
 
