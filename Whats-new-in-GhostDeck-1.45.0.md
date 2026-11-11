@@ -34,7 +34,7 @@ That pairs with a new **Show** list in four widgets. **Profiles** can show only 
 
 ## New looks: Scenes and the Charge limit
 
-**Scenes** come in three looks now. The **list** is the one you know. **Tiles** give each scene a large icon and its name, with the profile as a coloured line at the bottom. **Buttons** are compact pills with the profile as a dot, and fit twice as many scenes. Tiles and buttons also come in a wide 4x1 size. A scene name too long for one line takes a second one, and three dots only when two lines are not enough.
+**Scenes** come in three looks now (*Layout* in the widget's settings). The **list** is the one you know. **Tiles** give each scene a large icon and its name, with the profile as a coloured line at the bottom. **Buttons** are compact pills with the profile as a dot, and fit twice as many scenes. Tiles and buttons also come in a wide 4x1 size. A scene name too long for one line takes a second one, and three dots only when two lines are not enough.
 
 ![Scenes as a list, as tiles and as buttons, in several sizes](images/v1450-scenes-looks.png)
 
@@ -60,7 +60,7 @@ These widgets add **no read of the hardware**. GhostDeck already keeps the last 
 
 ## Layouts with names, and files to share
 
-**Edit layout → Layouts…** keeps the Dashboard of the moment under a name (up to twelve), loads one back from the list, and writes a layout to a `.json` file or reads one. After a load, the layout you had is one **Undo** away. A widget's settings card does the same for the style of that one widget: *Export style…* and *Load style…*.
+**Edit layout → Layouts…** keeps the Dashboard of the moment under a name (up to twelve), loads one back from the list, and writes a layout to a `.json` file or reads one. After a load, **Undo the load** brings back the layout you had. A widget's settings card does the same for the style of that one widget: *Export style…* and *Load style…*.
 
 ![The Layouts card](images/v1450-layouts.png)
 
@@ -68,9 +68,9 @@ A file holds **data only**: widget types, sizes and settings, your own labels am
 
 ## A catalogue that shows what is still to add
 
-The **Add a widget** panel in edit mode and the **Catalogue** view now list the widgets you have **not added yet** first, under their own caption, and the ones already on the Dashboard after them. A widget that is there carries a badge with a tick and the number of copies, and its Add button is an outline; the filled buttons are the ones still to add.
+The **Add widget** panel in edit mode and the **Catalogue** view now list the widgets you have **not added yet** first, under their own caption, and the ones already on the Dashboard after them. A widget that is there carries a badge with a tick and the number of copies, and its Add button is an outline; the filled buttons are the ones still to add.
 
-![The Add a widget panel in edit mode](images/v1450-catalog-panel.png)
+![The Add widget panel in edit mode](images/v1450-catalog-panel.png)
 
 ![The Catalogue view](images/v1450-catalog.png)
 
