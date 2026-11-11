@@ -4,13 +4,13 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
-## v1.45.0 - Settings for every Dashboard widget, history charts, and layouts to save and share
+## v1.45.0 - Settings for the Dashboard's widgets, history charts, and layouts to save and share
 *2026-11*
 
 Illustrated tour: **[What's new in GhostDeck 1.45.0](Whats-new-in-GhostDeck-1.45.0)**. Missed 1.44.0? Its tour is **[here](Whats-new-in-GhostDeck-1.44.0)** - everything in it is in this version too.
 
-- **Settings for every widget** - ⋯ → Settings… on any tile, with a live picture: colours from a palette of twelve, your own label, a segmented or continuous dial, the scale and warning thresholds of a ring, which lines the fan curve draws, MHz or GHz.
-- **Copies** - the same widget any number of times, each copy with its own settings; Profiles, Quick toggles, Scenes and Memory show only what you tick, down to one profile or one switch in a single cell.
+- **Settings for the widgets** - ⋯ → Settings… on a tile (all but the Community tile), with a live picture: colours from a palette of twelve, your own label, a segmented or continuous dial, the scale and warning thresholds of a ring, which lines the fan curve draws, MHz or GHz.
+- **Copies** - the same widget several times, each copy with its own settings (up to 200 widgets on a Dashboard); Profiles, Quick toggles, Scenes and Memory show only what you tick, down to one profile or one switch in a single cell.
 - **New looks** - Scenes as a list, tiles or buttons; the Charge limit as segments, a battery bar or a single cell.
 - **Three history widgets** - temperatures, fan target and fan speed over the last 5 to 60 minutes, with the reading at the cursor; no extra read of the hardware.
 - **Layouts** - keep the Dashboard under a name, load it back, write it to a file or read one; a widget's style travels the same way. Data only, checked whole before anything changes.
