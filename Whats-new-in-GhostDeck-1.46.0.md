@@ -23,6 +23,16 @@ Your processor keeps count of its own energy, and Windows publishes that count a
 
 The widget, the box and the overlay row appear only on processors that expose the counter; on the others there is simply nothing to show. The figure is what the processor reports about itself, not a reading at the wall: the discrete graphics card and the rest of the laptop are not in it. More in [TECHNICAL.md §89](https://github.com/wygodad/ghostdeck/blob/main/docs/TECHNICAL.md) and the [FAQ](https://github.com/wygodad/ghostdeck/blob/main/docs/FAQ.md).
 
+## Power test: the extended run, and processor only
+
+Some laptops heat up or change state during any five-minute run. The standard power test then reports **drift**, says the comparison is not safe to read, and running it again gives the same answer, because the shape of the run is what such a machine trips over: Silent goes first on a cold heatsink, Balanced is repeated only once at the end, a minute is shorter than some firmware's power windows, and the graphics chip is always loaded too.
+
+![The power test with the extended run selected](images/v1460-power-test-extended.png)
+
+- **Run length → Extended** (about twelve minutes): two minutes of **warm-up** on Balanced that nobody scores, then Balanced measured **before and after every profile**: Warm-up, Balanced (1), Silent, Balanced (2), Extreme, Balanced (3), and on a board with a fourth mode the probe and Balanced (4), 90 s per phase. Each profile is read against its own two neighbours, so a machine that slows down over the run cancels out, and the report says **per profile** whether its figure is readable.
+- **Processor only** leaves the graphics chip idle: the way to tell a limit that comes with the graphics load from one that is there regardless.
+- A standard run that drifted now says so in its verdict and has the extended run selected for *Start over*. The step list shows every phase, the repeated Balanced included.
+
 ## Fan speed: MSI's own formula, and every model reads the pair
 
 <!-- complete before the tag: 480000 (thanks @bengervais, #347 - the DSDT excerpt and the divisor question started it), the 33 models moved to byte pairs (database 20261209), the Creator 16 AI Studio readout, the MSI_AP pair on the backup path, 0.4 % against HWiNFO64 -->
