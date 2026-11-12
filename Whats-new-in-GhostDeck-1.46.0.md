@@ -11,7 +11,7 @@ Your processor keeps count of its own energy, and Windows publishes that count a
 
 ![The CPU power widget in its three looks](images/v1460-cpu-power-widgets.png)
 
-- **On the Dashboard**, a new widget, *CPU power*, in the catalogue. It has three looks (⋯ → *Settings…* → *Look*): a **number**, a **dial** lit to the value's share of a scale, or the last **two minutes as a trail**, so a profile switch or a load shows as a shape, not a flicker of digits. The dial and the trail take a scale of 45 to 250 W, or *Auto*: the highest value of the last two minutes, rounded up to 25 W, so an idle laptop is not a sliver on a 250 W dial.
+- **On the Dashboard**, a new widget, *CPU power*, in the catalogue. It has three looks (⋯ → *Settings…* → *Look*): a **number**, a **dial** lit to the value's share of a scale, or a **trail** of the last 2, 5, 15 or 30 minutes, drawn like the history widgets: a scale in watts on the left, grid lines, the time under the plot, and the reading at the cursor in a bubble. A profile switch or a load shows as a shape, not a flicker of digits. The dial and the trail take a scale of 45 to 250 W, or *Auto*: the highest value in view, rounded up to 25 W, so an idle laptop is not a sliver on a 250 W dial.
 - **On Status**, a box under the battery time, with a ? bubble that says where the figure comes from.
 - **In the overlay**, a *CPU power* row, off until you pick it in Settings → Gaming.
 - **In the power test**, a new **CPU W** column: a run now shows in watts what each profile lets the processor draw, next to the clocks and the work done.
