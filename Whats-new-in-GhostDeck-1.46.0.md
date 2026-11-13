@@ -52,6 +52,8 @@ With the anonymous statistics on, the weekly report now says two more things abo
 
 **If you turned the statistics on before this version, you are asked again.** A consent is to a text, and the text now names two more things, so about half a minute after the first start of 1.46.0 the card comes back with a short note on what changed and two buttons, *Keep sharing* and *Stop sharing*. No report goes out until you answer, and the community numbers (the Statistics view, the catalogue's Popular badges, the Community tile) wait with it: they come with the report, not without it. Closing the card with the ✕ only postpones the question to the next start; the Statistics view offers the same *Keep sharing* button meanwhile.
 
+![The consent card, asked again: what the report gained, Keep sharing or Stop sharing](images/v1460-stats-reconsent.png)
+
 ![What will be sent: each widget with its size, colour and dial](images/v1460-stats-styles.png)
 
 ## Smaller things
