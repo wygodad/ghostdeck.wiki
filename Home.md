@@ -27,6 +27,7 @@ Each version has an illustrated tour. Every tour starts with a short recap of th
 
 | Version | Date | In short |
 |---|---|---|
+| **[1.46.0](Whats-new-in-GhostDeck-1.46.0)** | 2026-11-13 | Processor power in watts, an extended power test, and MSI's own fan-speed formula |
 | **[1.45.0](Whats-new-in-GhostDeck-1.45.0)** | 2026-11-11 | Settings for the Dashboard's widgets, history charts, and layouts to save and share |
 | **[1.44.0](Whats-new-in-GhostDeck-1.44.0)** | 2026-11-08 | The Dashboard: your own screen of widgets, and what the community uses |
 | **[1.43.0](Whats-new-in-GhostDeck-1.43.0)** | 2026-10-30 | The two-table fan test, a switch for single-fan laptops, and how even the frames were |

@@ -1,7 +1,6 @@
-<!-- DRAFT started 2026-11-12: complete, date and remove this line before the v1.46.0 tag -->
 # What's new in GhostDeck 1.46.0
 
-*2026-11* · [Full changelog](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
+*2026-11-13* · [Full changelog](https://github.com/wygodad/ghostdeck/blob/main/CHANGELOG.md)
 
 > **Missed 1.45.0?** It came out on 2026-11-11: **settings for every Dashboard widget** (colours, labels, dials, thresholds, what a widget shows), the **same widget several times**, three **history widgets**, **layouts** under names and as files to share, and a catalogue that lists what you have not added yet first. Its tour is **[here](Whats-new-in-GhostDeck-1.45.0)** - everything in it is in this version too.
 
@@ -11,7 +10,7 @@ Your processor keeps count of its own energy, and Windows publishes that count a
 
 ![The CPU power widget in its three looks](images/v1460-cpu-power-widgets.png)
 
-- **On the Dashboard**, a new widget, *CPU power*, in the catalogue. It has three looks (⋯ → *Settings…* → *Look*): a **number**, a **dial** lit to the value's share of a scale, or a **trail** of the last 2, 5, 15 or 30 minutes, drawn like the history widgets: a scale in watts on the left, grid lines, the time under the plot, and the reading at the cursor in a bubble. A profile switch or a load shows as a shape, not a flicker of digits. The dial and the trail take a scale of 45 to 250 W, or *Auto*: the highest value in view, rounded up to 25 W, so an idle laptop is not a sliver on a 250 W dial.
+- **On the Dashboard**, a new widget, *CPU power*, in the catalogue. It has three looks (⋯ → *Settings…* → *Look*): a **number**, a **dial** lit to the value's share of a scale, or a **trail** of the last 2, 5, 15 or 30 minutes, drawn like the history widgets: a scale in watts on the left, grid lines, the time under the plot, and the reading at the cursor in a bubble. A profile switch or a load shows as a shape, not a flicker of digits. The dial and the trail take a scale of 45 to 250 W, or *Auto*: the highest value in view, rounded up to 25 W, so an idle laptop is not a sliver on a 250 W dial. The trail fills for as long as GhostDeck runs, window open or not.
 - **On Status**, a box under the battery time, with a ? bubble that says where the figure comes from.
 - **In the overlay**, a *CPU power* row, off until you pick it in Settings → Gaming.
 - **In the power test**, a new **CPU W** column: a run now shows in watts what each profile lets the processor draw, next to the clocks and the work done.
@@ -25,7 +24,7 @@ The widget, the box and the overlay row appear only on processors that expose th
 
 ## Power test: the extended run, and processor only
 
-Some laptops heat up or change state during any five-minute run. The standard power test then reports **drift**, says the comparison is not safe to read, and running it again gives the same answer, because the shape of the run is what such a machine trips over: Silent goes first on a cold heatsink, Balanced is repeated only once at the end, a minute is shorter than some firmware's power windows, and the graphics chip is always loaded too.
+Some laptops heat up or change state during any five-minute run. The standard power test then reports **drift**, says the comparison is not safe to read, and running it again gives the same answer, because the shape of the run is what such a machine trips over: Silent goes first on a cold heatsink, Balanced is repeated only once at the end, a minute is shorter than some firmware's power windows, and the graphics chip is always loaded too ([#210](https://github.com/wygodad/ghostdeck/issues/210), twice).
 
 ![The power test with the extended run selected](images/v1460-power-test-extended.png)
 
@@ -35,20 +34,28 @@ Some laptops heat up or change state during any five-minute run. The standard po
 
 ## Fan speed: MSI's own formula, and every model reads the pair
 
-<!-- complete before the tag: 480000 (thanks @bengervais, #347 - the DSDT excerpt and the divisor question started it), the 33 models moved to byte pairs (database 20261209), the Creator 16 AI Studio readout, the MSI_AP pair on the backup path, 0.4 % against HWiNFO64 -->
+An owner of a Creator 16 AI Studio sent the fan routine from his laptop's firmware description and asked why GhostDeck divides by 478000 when the firmware's own numbers give 480000 ([#347](https://github.com/wygodad/ghostdeck/issues/347), thanks **@bengervais**). He was right, and the question went further than one model:
+
+- **480000 on every path.** The tachometer registers hold the time between two pulses of the fan; MSI Center's own fan routine turns that into revolutions per minute as 480000 divided by the register value, and so does GhostDeck now. Each readout is about 0.4 % higher than before (3380 instead of 3366 rpm at the same value); HWiNFO64 keeps showing the lower figure, so a small gap between the two is expected. The Linux kernel's `msi-wmi-platform` driver documents the same registers.
+- **The pair on every model** (model database 20261209). MSI Center reads every board's tachometer as a 16-bit pair, high byte then low byte. GhostDeck read 33 models as a single byte, which is right only while the high byte is zero, above roughly 1880 rpm; a fan slowed below that by a flat curve showed an impossible number. Those 33 models now carry the pair too, and the Katana GF76 11UC / 11UD gains its GPU fan ([#325](https://github.com/wygodad/ghostdeck/issues/325)).
+- **The backup WMI path too.** On the older laptops GhostDeck reaches through the device's data blocks the tachometer is now the byte pair `MSI_AP[3]:[2]` / `[5]:[4]`, as the vendor's app reads it; the **fan sweep**, the **two-table test** and the *In action* view see those tachometers as well, so a Delta 15 or GF65 Thin is no longer judged by its duty readback alone.
+- **Creator 16 AI Studio A1VHG**: fan RPM on, as the pair at `0xC8:C9` / `0xCA:CB`.
 
 ## Message cards are easier to read, and a long title wraps
 
-<!-- complete before the tag: 15 px semibold body (owner's "shimmering" text), the heading wraps (#348, thanks @M-Essa11) -->
-
-## Fan sweep and the two-table test on the backup path
-
-<!-- complete before the tag: the tachometers of the MSI_AP pairs, the Delta 15 and GF65 no longer judged by duty alone -->
+- The body text of every GhostDeck card (the firmware guard, the Apex and statistics consents, the test consents, the settings-copy questions, alerts) is **15 px semibold** instead of 13.5 px regular. A card is a translucent layered window, which only allows grey-scale anti-aliasing, and the thin strokes of the regular face read as shimmering at 125-150 %. The card grows with the text, about 6 % taller.
+- **A long card title no longer runs past the card's edge** ([#348](https://github.com/wygodad/ghostdeck/issues/348), thanks **@M-Essa11**). The heading was drawn on one line, and the title of the 1.45.0 announcement did not fit; it now wraps like the body.
 
 ## Statistics: which colours and dial styles people pick
 
-<!-- complete before the tag: from DOC/GhostDeck-1.46-przekazanie-statystyki-stylow.md -->
+With the anonymous statistics on, the weekly report now says two more things about each widget type on the Dashboard: the main **colour** of its first copy (one of the twelve palette colours, or the default) and, for a ring, whether its **dial** is segmented or continuous. Nothing else of a widget's settings is sent: no label, scale, threshold, or picked profile, switch, scene or disk. The consent card names the two fields, and *Show what will be sent* (Settings → System) shows them beside each widget's size, the colour as a disc and the dial in words.
+
+**If you turned the statistics on before this version, you are asked again.** A consent is to a text, and the text now names two more things, so about half a minute after the first start of 1.46.0 the card comes back with a short note on what changed and two buttons, *Keep sharing* and *Stop sharing*. No report goes out until you answer, and the community numbers (the Statistics view, the catalogue's Popular badges, the Community tile) wait with it: they come with the report, not without it. Closing the card with the ✕ only postpones the question to the next start; the Statistics view offers the same *Keep sharing* button meanwhile.
+
+![What will be sent: each widget with its size, colour and dial](images/v1460-stats-styles.png)
 
 ## Smaller things
 
-<!-- complete before the tag: GF63 Thin 9SC tested (#344, thanks @Heroofdarkness7788), Raider A18 HX A7VIG second owner (#349/#350, thanks @Shadeqrn), model database 20261208-20261211 -->
+- **GF63 Thin 9SC is a tested model** (model database 20261211): its path test passed on the backup WMI path, and the owner confirmed Silent audibly quiet and switching stable ([#344](https://github.com/wygodad/ghostdeck/issues/344), thanks **@Heroofdarkness7788**). The fan-curve editor stays off for this model.
+- **Raider A18 HX A7VIG confirmed by a second owner** (model database 20261210): the capture matches the entry byte for byte and the power test is clean; on this board Silent keeps the processor's speed and runs the fans far slower ([#349](https://github.com/wygodad/ghostdeck/issues/349), [#350](https://github.com/wygodad/ghostdeck/issues/350), thanks **@Shadeqrn**).
+- Model database 20261208 to 20261211: 160 models recognised, 59 tested.

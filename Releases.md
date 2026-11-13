@@ -4,6 +4,20 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.46.0 - Processor power in watts, an extended power test, and MSI's own fan-speed formula
+*2026-11-13*
+
+Illustrated tour: **[What's new in GhostDeck 1.46.0](Whats-new-in-GhostDeck-1.46.0)**. Missed 1.45.0? Its tour is **[here](Whats-new-in-GhostDeck-1.45.0)** - everything in it is in this version too.
+
+- **Processor power in watts** - from Windows' own Energy Meter counters, no driver: a box on Status, a row in the overlay, a Dashboard widget with three looks (number, dial, a 2-30 minute trail with a scale and the reading at the cursor), the `cpuWatts` field of `--status`, and a **CPU W** column in the power test.
+- **Power test: the extended run** - for laptops that heat up or change state during any run: a two-minute warm-up nobody scores, then Balanced before and after every profile, 90 s per phase, so each profile is read against its own two neighbours and the report says per profile whether its figure is readable. A **processor only** box leaves the graphics chip idle. A standard run that drifted now points at the extended one.
+- **Fan speed** - MSI Center's own formula (480000 / register) on every path, and the tachometer read as a 16-bit pair on every model, the backup WMI path included; the fan sweep and the two-table test see those tachometers too ([#347](https://github.com/wygodad/ghostdeck/issues/347), thanks **@bengervais**).
+- **Message cards** - 15 px semibold body text, and a long title wraps instead of running off the card ([#348](https://github.com/wygodad/ghostdeck/issues/348), thanks **@M-Essa11**).
+- **Statistics** - with the anonymous statistics on, the weekly report names each widget type's main colour and dial style; *Show what will be sent* shows both. Anyone who agreed before this version is asked again, and nothing is sent until they answer.
+- **Models** - GF63 Thin 9SC tested ([#344](https://github.com/wygodad/ghostdeck/issues/344), thanks **@Heroofdarkness7788**), Raider A18 HX A7VIG confirmed by a second owner ([#349](https://github.com/wygodad/ghostdeck/issues/349), thanks **@Shadeqrn**), Creator 16 AI Studio A1VHG with fan RPM; model database 20261211, 160 models, 59 tested.
+
+---
+
 ## v1.45.0 - Settings for the Dashboard's widgets, history charts, and layouts to save and share
 *2026-11-11*
 
