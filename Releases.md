@@ -4,6 +4,19 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.47.0 - Ready for .NET 10, menus in GhostDeck's colours, and six small things
+*2026-11-24*
+
+Illustrated tour: **[What's new in GhostDeck 1.47.0](Whats-new-in-GhostDeck-1.47.0)**. Missed 1.46.0? Its tour is **[here](Whats-new-in-GhostDeck-1.46.0)** - everything in it is in this version too.
+
+- **An update that needs a newer .NET asks first** - install .NET with the update (Microsoft's own installer, hash and signature checked), download it yourself, or cancel; the only time GhostDeck ever installs anything. It prepares the move to .NET 10.
+- **Right-click menus in GhostDeck's colours** - the tray menu and the scene card's menu follow the dark or light theme (thanks **@ymg2006** for the idea).
+- **Fan Boost until the laptop has cooled**, **buttons on the temperature alert card** (*Turn on Fan Boost*, *Switch to Silent*), an **automation pause**, **scenes to a file and back**, and **History charts as a picture**.
+- **Older laptops on the backup WMI path** - recognised after a cold boot without Dragon Center ([#230](https://github.com/wygodad/ghostdeck/issues/230), thanks **@scorvus99**), the fan curve checked and written again if the controller replaced it ([#352](https://github.com/wygodad/ghostdeck/issues/352)), and a fan-curve report that explains itself ([#354](https://github.com/wygodad/ghostdeck/issues/354)).
+- **Models** - GS66 Stealth and Raider A16 HX B8WH tested, Vector GP77 13VG and Prestige 16 AI+ MercedesAMG B2VMG new, GS66 Stealth 10UE / 10UH and GL65 / GP65 Leopard on the backup path; model database 20261221, 164 models, 61 tested.
+
+---
+
 ## v1.46.0 - Processor power in watts, an extended power test, and MSI's own fan-speed formula
 *2026-11-13*
 
