@@ -4,6 +4,21 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.48.0 - See what writes to your SSD, a disk write alert, and a dark title bar
+*2026-12-05*
+
+Illustrated tour: **[What's new in GhostDeck 1.48.0](Whats-new-in-GhostDeck-1.48.0)**. Missed 1.47.0? Its tour is **[here](Whats-new-in-GhostDeck-1.47.0)** - everything in it is in this version too.
+
+- **Status → Disks** - how much is written to each drive: the rate now, the last hour, today, seven days as bars you can move back week by week, the total since the drive was new and the drive's own wear figure. Always on, from the drive's own counter.
+- **... and what writes it** - with *Track files and programs* on (off by default), the ten programs that wrote most and, drive by drive, the folders and files, from the last hour to all time. The history stays on your computer: thirty days in detail, older days by folder, delete it month by month, export as CSV.
+- **Disk write alert** (Settings → Automation, off by default) - one program above a limit on one disk in an hour or a day: an on-screen message, a card and a line in the change history, with a list of programs and folders to leave out.
+- **Three Dashboard widgets** - today's figure, the hours as bars, the programs that write the most.
+- **The dark theme reaches the title bar and the scroll bars**, and **GhostDeck asks the hardware less often** (readers share one reading; a minimized window stops reading).
+- **Backup WMI path** - the path test starts after a cold boot without Dragon Center ([#368](https://github.com/wygodad/ghostdeck/issues/368), thanks **@kilimon**).
+- **Models** - Vector GP77 13VG and Katana 17 HX B14WGK / B14WFK tested, Crosshair A16 HX E8WGXK new, GF63 Thin 11UC / 11SC fan curve verified; model database 20270105, 165 models, 63 tested.
+
+---
+
 ## v1.47.0 - Ready for .NET 10, menus in GhostDeck's colours, and six small things
 *2026-11-24*
 
