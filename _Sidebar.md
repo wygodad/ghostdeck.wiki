@@ -13,10 +13,10 @@
 - [How it works](https://github.com/wygodad/ghostdeck/blob/main/docs/TECHNICAL.md)
 
 **What's new**
+- [1.50.0](Whats-new-in-GhostDeck-1.50.0) · 2026-12-23
 - [1.48.0](Whats-new-in-GhostDeck-1.48.0) · 2026-12-05
 - [1.47.0](Whats-new-in-GhostDeck-1.47.0) · 2026-11-24
 - [1.46.0](Whats-new-in-GhostDeck-1.46.0) · 2026-11-13
 - [1.45.0](Whats-new-in-GhostDeck-1.45.0) · 2026-11-11
 - [1.44.0](Whats-new-in-GhostDeck-1.44.0) · 2026-11-08
-- [1.43.0](Whats-new-in-GhostDeck-1.43.0) · 2026-10-30
 - [All versions](Home#whats-new-release-by-release)

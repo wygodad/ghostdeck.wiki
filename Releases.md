@@ -4,6 +4,22 @@ A running blog of what changed in each GhostDeck release — newest first. Grab 
 
 ---
 
+## v1.50.0 - More answers about disk writes, a weekly summary, and .NET 10
+*2026-12-23*
+
+Illustrated tour: **[What's new in GhostDeck 1.50.0](Whats-new-in-GhostDeck-1.50.0)**. Missed 1.48.0? Its tour is **[here](Whats-new-in-GhostDeck-1.48.0)** - everything in it is in this version too. There was no 1.49.
+
+- **Runs on .NET 10** - Microsoft ended support for .NET 8 in November 2026. From 1.47 or 1.48 update in the app: if the computer has no .NET 10 yet, a card asks first and can install it. From 1.46 or earlier download `GhostDeck-win-x64-net10.exe` by hand.
+- **Status → Disks answers more** - the week against the one before, the record day, the hour with the most writes, who writes to each drive, programs that are new today, the eight files written to most, the last seven days hour by hour, and each drive's temperature.
+- **Save or copy this view** - as a picture or as text, for the whole view or one drive, with your Windows user name left out of the folder paths.
+- **A daily limit for a whole drive, a weekly summary card and a disk write row in the gaming overlay** - all three off until you turn them on. The report after a game says how much was written while it ran.
+- **Updates say what happened** - no connection, a download that stopped, a Windows restart that .NET asks for.
+- **Laptops with one fan** - the switch that writes to both fan tables and the two-table test start only when the tables could be read first, and the fan tests give the fans back even when the laptop refuses a write; GF63 Thin 9SC joins the single-fan models ([#368](https://github.com/wygodad/ghostdeck/issues/368), thanks **@kilimon**).
+- **Backup WMI path** - a GS66 Stealth 10UH with a BIOS named `E16V3INV` is recognised ([#415](https://github.com/wygodad/ghostdeck/issues/415), thanks **@paehler**).
+- **Models** - Raider GE78 HX Smart Touchpad 13V, Prestige A16 AI+ A3HMG / Summit A16 AI+ A3HMTG, Crosshair A16 HX E8WGXK, GS66 Stealth 10UE / 10UH and Katana 17 B12UCXK / B12VGK / B12VEK tested; Crosshair 16 HX E14WGK, Stealth A18 AI+ A3XWHG / A3XWJG and Alpha 15 A3DDK new; model database 20270126, 168 models, 68 tested.
+
+---
+
 ## v1.48.0 - See what writes to your SSD, a disk write alert, and a dark title bar
 *2026-12-05*
 

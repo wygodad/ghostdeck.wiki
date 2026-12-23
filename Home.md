@@ -27,6 +27,7 @@ Each version has an illustrated tour. Every tour starts with a short recap of th
 
 | Version | Date | In short |
 |---|---|---|
+| **[1.50.0](Whats-new-in-GhostDeck-1.50.0)** | 2026-12-23 | More answers about disk writes, a weekly summary, and .NET 10 |
 | **[1.48.0](Whats-new-in-GhostDeck-1.48.0)** | 2026-12-05 | See what writes to your SSD, a disk write alert, and a dark title bar |
 | **[1.47.0](Whats-new-in-GhostDeck-1.47.0)** | 2026-11-24 | Ready for .NET 10, menus in GhostDeck's colours, and six small things |
 | **[1.46.0](Whats-new-in-GhostDeck-1.46.0)** | 2026-11-13 | Processor power in watts, an extended power test, and MSI's own fan-speed formula |
